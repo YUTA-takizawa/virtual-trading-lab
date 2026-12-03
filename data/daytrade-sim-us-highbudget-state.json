@@ -1,5 +1,5 @@
 {
-  "cashJpy": 2943070.1823758725,
+  "cashJpy": 2920859.7736024405,
   "realizedPnlTotalJpy": -13738.002885101007,
   "taxPaidTotalJpy": 10203.901399615539,
   "secFeeTotalUsd": 0.4441127519430915,
@@ -13,6 +13,13 @@
           "entryPriceUsd": 246.61500549316406,
           "entryFxRate": 159.70299377441407,
           "entryDate": "2026-11-28"
+        },
+        {
+          "trancheNumber": 2,
+          "shares": 0.57176,
+          "entryPriceUsd": 241.36000061035156,
+          "entryFxRate": 160.94499816894532,
+          "entryDate": "2026-12-04"
         }
       ]
     },
@@ -40,14 +47,13 @@
     }
   },
   "pendingOrders": {
-    "ADSK": {
-      "action": "buy",
-      "trancheNumber": 2,
-      "reason": "平均取得単価比+2.7%まで上昇し思惑通りに動き始めたため追撃買い（1:2:6の2段階目）",
-      "queuedDate": "2026-12-03"
+    "CPRT": {
+      "action": "sell",
+      "reason": "株価が75日移動平均を3%超下回りトレンドが崩れたため手仕舞い（トレンド割れ決済）",
+      "queuedDate": "2026-12-04"
     }
   },
-  "lastRunDate": "2026-12-03",
+  "lastRunDate": "2026-12-04",
   "log": [
     {
       "date": "2026-09-08",
@@ -1274,6 +1280,16 @@
       "shares": 2.24496,
       "reason": "前日比急落（-4.2%）を確認、RSI 38・出来高1.4倍で裏付けあり（ルール1: 急落は買い、打診買い）",
       "trancheNumber": 1
+    },
+    {
+      "date": "2026-12-04",
+      "symbol": "ADSK",
+      "action": "buy",
+      "priceUsd": 241.36000061035156,
+      "fxRate": 160.94499816894532,
+      "shares": 0.57176,
+      "reason": "平均取得単価比+2.7%まで上昇し思惑通りに動き始めたため追撃買い（1:2:6の2段階目）",
+      "trancheNumber": 2
     }
   ],
   "equityHistory": [
@@ -1528,6 +1544,10 @@
     {
       "date": "2026-12-03",
       "totalEquityJpy": 2976365.0438780775
+    },
+    {
+      "date": "2026-12-04",
+      "totalEquityJpy": 2974443.3955243938
     }
   ]
 }
