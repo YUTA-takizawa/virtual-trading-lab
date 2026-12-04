@@ -1,7 +1,7 @@
 {
-  "cashUsd": 4577.353309824373,
-  "realizedPnlTotalUsd": -422.6537427224696,
-  "feesPaidTotalUsd": 2.1945360880813336,
+  "cashUsd": 4648.128160734477,
+  "realizedPnlTotalUsd": -351.8876215888247,
+  "feesPaidTotalUsd": 2.257195114653663,
   "positions": {
     "APP": {
       "lots": [
@@ -9,24 +9,6 @@
           "quantity": 2.82885,
           "entryPriceUsd": 353.5,
           "entryDate": "2026-11-07"
-        }
-      ]
-    },
-    "TTWO": {
-      "lots": [
-        {
-          "quantity": 4.5685,
-          "entryPriceUsd": 218.88999938964844,
-          "entryDate": "2026-11-27"
-        }
-      ]
-    },
-    "DIS": {
-      "lots": [
-        {
-          "quantity": 7.81066,
-          "entryPriceUsd": 128.02999877929688,
-          "entryDate": "2026-12-02"
         }
       ]
     },
@@ -47,30 +29,48 @@
           "entryDate": "2026-12-04"
         }
       ]
+    },
+    "MPWR": {
+      "lots": [
+        {
+          "quantity": 0.72463,
+          "entryPriceUsd": 1380,
+          "entryDate": "2026-12-05"
+        }
+      ]
+    },
+    "RKLB": {
+      "lots": [
+        {
+          "quantity": 17.03722,
+          "entryPriceUsd": 58.69499969482422,
+          "entryDate": "2026-12-05"
+        }
+      ]
     }
   },
   "pendingOrders": {
-    "DIS": {
+    "APP": {
       "action": "sell",
       "reason": "上位5位から陥落、手仕舞い",
-      "queuedDate": "2026-12-04"
+      "queuedDate": "2026-12-05"
+    },
+    "CRWD": {
+      "action": "buy",
+      "budgetUsd": 1000,
+      "reason": "20日騰落率23.6%で全銘柄中3位、上位5入りのため買い",
+      "queuedDate": "2026-12-05"
     },
     "MPWR": {
-      "action": "buy",
-      "budgetUsd": 1000,
-      "reason": "20日騰落率15.3%で全銘柄中5位、上位5入りのため買い",
-      "queuedDate": "2026-12-04"
-    },
-    "RKLB": {
-      "action": "buy",
-      "budgetUsd": 1000,
-      "reason": "20日騰落率15.8%で全銘柄中4位、上位5入りのため買い",
-      "queuedDate": "2026-12-04"
-    },
-    "TTWO": {
       "action": "sell",
       "reason": "上位5位から陥落、手仕舞い",
-      "queuedDate": "2026-12-04"
+      "queuedDate": "2026-12-05"
+    },
+    "TSLA": {
+      "action": "buy",
+      "budgetUsd": 1000,
+      "reason": "20日騰落率18.9%で全銘柄中5位、上位5入りのため買い",
+      "queuedDate": "2026-12-05"
     }
   },
   "log": [
@@ -1409,13 +1409,45 @@
       "priceUsd": 446.2099914550781,
       "quantity": 2.24109,
       "reason": "20日騰落率12.9%で全銘柄中4位、上位5入りのため買い"
+    },
+    {
+      "date": "2026-12-05",
+      "symbol": "DIS",
+      "action": "sell",
+      "priceUsd": 130.94500732421875,
+      "quantity": 7.81066,
+      "reason": "上位5位から陥落、手仕舞い",
+      "realizedPnlUsd": 22.737071642702745,
+      "feesUsd": 0.031068998776683836
+    },
+    {
+      "date": "2026-12-05",
+      "symbol": "MPWR",
+      "action": "buy",
+      "priceUsd": 1380,
+      "quantity": 0.72463,
+      "reason": "20日騰落率15.3%で全銘柄中5位、上位5入りのため買い"
+    },
+    {
+      "date": "2026-12-05",
+      "symbol": "RKLB",
+      "action": "buy",
+      "priceUsd": 58.69499969482422,
+      "quantity": 17.03722,
+      "reason": "20日騰落率15.8%で全銘柄中4位、上位5入りのため買い"
+    },
+    {
+      "date": "2026-12-05",
+      "symbol": "TTWO",
+      "action": "sell",
+      "priceUsd": 229.41000366210938,
+      "quantity": 4.5685,
+      "reason": "上位5位から陥落、手仕舞い",
+      "realizedPnlUsd": 48.02904949094216,
+      "feesUsd": 0.03159002779564514
     }
   ],
   "equityHistory": [
-    {
-      "date": "2026-09-05",
-      "totalEquityUsd": 10000
-    },
     {
       "date": "2026-09-08",
       "totalEquityUsd": 10227.289915578614
@@ -1671,6 +1703,10 @@
     {
       "date": "2026-12-04",
       "totalEquityUsd": 9979.94075982895
+    },
+    {
+      "date": "2026-12-05",
+      "totalEquityUsd": 9956.08176717094
     }
   ]
 }

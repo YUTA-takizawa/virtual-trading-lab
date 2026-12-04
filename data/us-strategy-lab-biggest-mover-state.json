@@ -1,17 +1,8 @@
 {
-  "cashUsd": 7213.939096373434,
-  "realizedPnlTotalUsd": -786.0614577804687,
-  "feesPaidTotalUsd": 1.6668392499275198,
+  "cashUsd": 7290.4034849804575,
+  "realizedPnlTotalUsd": -709.5970206134165,
+  "feesPaidTotalUsd": 1.6990150739030965,
   "positions": {
-    "NBIS": {
-      "lots": [
-        {
-          "quantity": 10.07861,
-          "entryPriceUsd": 99.22000122070312,
-          "entryDate": "2026-12-03"
-        }
-      ]
-    },
     "ALAB": {
       "lots": [
         {
@@ -20,19 +11,28 @@
           "entryDate": "2026-12-04"
         }
       ]
+    },
+    "DXCM": {
+      "lots": [
+        {
+          "quantity": 13.9821,
+          "entryPriceUsd": 71.5199966430664,
+          "entryDate": "2026-12-05"
+        }
+      ]
     }
   },
   "pendingOrders": {
-    "DXCM": {
-      "action": "buy",
-      "budgetUsd": 1000,
-      "reason": "本日の値動き-15.5%で全銘柄中最大、値幅ロトとして買い",
-      "queuedDate": "2026-12-04"
-    },
-    "NBIS": {
+    "ALAB": {
       "action": "sell",
       "reason": "保有期間1日の上限に到達、理由を問わず無条件で手仕舞い",
-      "queuedDate": "2026-12-04"
+      "queuedDate": "2026-12-05"
+    },
+    "CRWV": {
+      "action": "buy",
+      "budgetUsd": 1000,
+      "reason": "本日の値動き-13.0%で全銘柄中最大、値幅ロトとして買い",
+      "queuedDate": "2026-12-05"
     }
   },
   "log": [
@@ -1041,13 +1041,27 @@
       "reason": "保有期間1日の上限に到達、理由を問わず無条件で手仕舞い",
       "realizedPnlUsd": 131.1586399569244,
       "feesUsd": 0.033302543075616274
+    },
+    {
+      "date": "2026-12-05",
+      "symbol": "DXCM",
+      "action": "buy",
+      "priceUsd": 71.5199966430664,
+      "quantity": 13.9821,
+      "reason": "本日の値動き-15.5%で全銘柄中最大、値幅ロトとして買い"
+    },
+    {
+      "date": "2026-12-05",
+      "symbol": "NBIS",
+      "action": "sell",
+      "priceUsd": 106.80999755859375,
+      "quantity": 10.07861,
+      "reason": "保有期間1日の上限に到達、理由を問わず無条件で手仕舞い",
+      "realizedPnlUsd": 76.46443716705221,
+      "feesUsd": 0.03217582397557678
     }
   ],
   "equityHistory": [
-    {
-      "date": "2026-09-05",
-      "totalEquityUsd": 10000
-    },
     {
       "date": "2026-09-08",
       "totalEquityUsd": 10097.09854
@@ -1303,6 +1317,10 @@
     {
       "date": "2026-12-04",
       "totalEquityUsd": 9413.918161590414
+    },
+    {
+      "date": "2026-12-05",
+      "totalEquityUsd": 9246.226926202839
     }
   ]
 }
