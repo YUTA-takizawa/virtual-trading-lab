@@ -1,9 +1,9 @@
 {
-  "cashJpy": 920858.5451957835,
-  "realizedPnlTotalJpy": -13579.939118892149,
+  "cashJpy": 931381.9577573973,
+  "realizedPnlTotalJpy": -14165.480833491742,
   "taxPaidTotalJpy": 10205.898081867275,
-  "secFeeTotalUsd": 0.4441127519430915,
-  "finraFeeTotalUsd": 0.4200000000000002,
+  "secFeeTotalUsd": 0.45411275194309153,
+  "finraFeeTotalUsd": 0.4300000000000002,
   "positions": {
     "ADSK": {
       "tranches": [
@@ -33,27 +33,17 @@
           "entryDate": "2026-12-01"
         }
       ]
-    },
-    "CPRT": {
-      "tranches": [
-        {
-          "trancheNumber": 1,
-          "shares": 2.27797,
-          "entryPriceUsd": 30.290000915527344,
-          "entryFxRate": 161.00000610351563,
-          "entryDate": "2026-12-03"
-        }
-      ]
     }
   },
   "pendingOrders": {
-    "CPRT": {
-      "action": "sell",
-      "reason": "株価が75日移動平均を3%超下回りトレンドが崩れたため手仕舞い（トレンド割れ決済）",
-      "queuedDate": "2026-12-04"
+    "VRTX": {
+      "action": "buy",
+      "trancheNumber": 2,
+      "reason": "平均取得単価比+2.0%まで上昇し思惑通りに動き始めたため追撃買い（1:2:6の2段階目）",
+      "queuedDate": "2026-12-05"
     }
   },
-  "lastRunDate": "2026-12-04",
+  "lastRunDate": "2026-12-05",
   "log": [
     {
       "date": "2026-09-08",
@@ -1290,13 +1280,22 @@
       "shares": 0.57176,
       "reason": "平均取得単価比+2.8%まで上昇し思惑通りに動き始めたため追撃買い（1:2:6の2段階目）",
       "trancheNumber": 2
+    },
+    {
+      "date": "2026-12-05",
+      "symbol": "CPRT",
+      "action": "sell",
+      "priceUsd": 28.790000915527344,
+      "fxRate": 160.50899658203124,
+      "shares": 2.27797,
+      "reason": "株価が75日移動平均を3%超下回りトレンドが崩れたため手仕舞い（トレンド割れ決済）",
+      "realizedPnlJpy": -585.5417145995925,
+      "tax": 0,
+      "secFeeUsd": 0.01,
+      "finraFeeUsd": 0.01
     }
   ],
   "equityHistory": [
-    {
-      "date": "2026-09-05",
-      "totalEquityJpy": 1000000
-    },
     {
       "date": "2026-09-08",
       "totalEquityJpy": 998941.9319800686
@@ -1548,6 +1547,10 @@
     {
       "date": "2026-12-04",
       "totalEquityJpy": 974580.8496883187
+    },
+    {
+      "date": "2026-12-05",
+      "totalEquityJpy": 975725.4910487499
     }
   ]
 }
