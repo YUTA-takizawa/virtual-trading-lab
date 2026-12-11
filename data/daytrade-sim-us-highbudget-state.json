@@ -1,28 +1,10 @@
 {
-  "cashJpy": 2842470.4643075857,
-  "realizedPnlTotalJpy": -14318.219819287411,
+  "cashJpy": 2841001.9115500594,
+  "realizedPnlTotalJpy": -16109.773299463575,
   "taxPaidTotalJpy": 10203.901399615539,
-  "secFeeTotalUsd": 0.45411275194309153,
-  "finraFeeTotalUsd": 0.4300000000000002,
+  "secFeeTotalUsd": 0.46411275194309154,
+  "finraFeeTotalUsd": 0.4400000000000002,
   "positions": {
-    "ADSK": {
-      "tranches": [
-        {
-          "trancheNumber": 1,
-          "shares": 0.27978,
-          "entryPriceUsd": 246.61500549316406,
-          "entryFxRate": 159.70299377441407,
-          "entryDate": "2026-11-28"
-        },
-        {
-          "trancheNumber": 2,
-          "shares": 0.57176,
-          "entryPriceUsd": 241.36000061035156,
-          "entryFxRate": 160.94499816894532,
-          "entryDate": "2026-12-04"
-        }
-      ]
-    },
     "VRTX": {
       "tranches": [
         {
@@ -47,34 +29,49 @@
           "entryDate": "2026-12-10"
         }
       ]
+    },
+    "FER": {
+      "tranches": [
+        {
+          "trancheNumber": 1,
+          "shares": 1.12192,
+          "entryPriceUsd": 60.61000061035156,
+          "entryFxRate": 161.31000366210938,
+          "entryDate": "2026-12-12"
+        }
+      ]
+    },
+    "GEHC": {
+      "tranches": [
+        {
+          "trancheNumber": 1,
+          "shares": 0.87179,
+          "entryPriceUsd": 78,
+          "entryFxRate": 161.31000366210938,
+          "entryDate": "2026-12-12"
+        }
+      ]
+    },
+    "SNPS": {
+      "tranches": [
+        {
+          "trancheNumber": 1,
+          "shares": 0.15464,
+          "entryPriceUsd": 439.7099914550781,
+          "entryFxRate": 161.31000366210938,
+          "entryDate": "2026-12-12"
+        }
+      ]
     }
   },
   "pendingOrders": {
-    "ADSK": {
-      "action": "sell",
-      "reason": "株価が75日移動平均を3%超下回りトレンドが崩れたため手仕舞い（トレンド割れ決済）",
-      "queuedDate": "2026-12-11"
-    },
     "FER": {
-      "action": "buy",
-      "trancheNumber": 1,
-      "reason": "前日比急落（-4.4%）を確認、RSI 50・出来高1.3倍で裏付けあり（ルール1: 急落は買い、打診買い）",
-      "queuedDate": "2026-12-11"
-    },
-    "GEHC": {
-      "action": "buy",
-      "trancheNumber": 1,
-      "reason": "前日比急落（-3.3%）を確認、RSI 37・出来高1.3倍で裏付けあり（ルール1: 急落は買い、打診買い）",
-      "queuedDate": "2026-12-11"
-    },
-    "SNPS": {
-      "action": "buy",
-      "trancheNumber": 1,
-      "reason": "前日比急落（-3.3%）を確認、RSI 53・出来高1.4倍で裏付けあり（ルール1: 急落は買い、打診買い）",
-      "queuedDate": "2026-12-11"
+      "action": "sell",
+      "reason": "前日比急騰（4.1%）＋RSI 64で過熱、利益確定（ルール8: もう一段跳ねたら利確）",
+      "queuedDate": "2026-12-12"
     }
   },
-  "lastRunDate": "2026-12-11",
+  "lastRunDate": "2026-12-12",
   "log": [
     {
       "date": "2026-09-15",
@@ -1234,6 +1231,49 @@
       "shares": 0.76381,
       "reason": "RSI 52で上昇トレンドが明確になったため本買い（1:2:6の3段階目）",
       "trancheNumber": 3
+    },
+    {
+      "date": "2026-12-12",
+      "symbol": "ADSK",
+      "action": "sell",
+      "priceUsd": 229.32000732421875,
+      "fxRate": 161.01000366210937,
+      "shares": 0.85154,
+      "reason": "株価が75日移動平均を3%超下回りトレンドが崩れたため手仕舞い（トレンド割れ決済）",
+      "realizedPnlJpy": -1791.5534801761642,
+      "tax": 0,
+      "secFeeUsd": 0.01,
+      "finraFeeUsd": 0.01
+    },
+    {
+      "date": "2026-12-12",
+      "symbol": "FER",
+      "action": "buy",
+      "priceUsd": 60.61000061035156,
+      "fxRate": 161.31000366210938,
+      "shares": 1.12192,
+      "reason": "前日比急落（-4.4%）を確認、RSI 50・出来高1.3倍で裏付けあり（ルール1: 急落は買い、打診買い）",
+      "trancheNumber": 1
+    },
+    {
+      "date": "2026-12-12",
+      "symbol": "GEHC",
+      "action": "buy",
+      "priceUsd": 78,
+      "fxRate": 161.31000366210938,
+      "shares": 0.87179,
+      "reason": "前日比急落（-3.3%）を確認、RSI 37・出来高1.3倍で裏付けあり（ルール1: 急落は買い、打診買い）",
+      "trancheNumber": 1
+    },
+    {
+      "date": "2026-12-12",
+      "symbol": "SNPS",
+      "action": "buy",
+      "priceUsd": 439.7099914550781,
+      "fxRate": 161.31000366210938,
+      "shares": 0.15464,
+      "reason": "前日比急落（-3.3%）を確認、RSI 53・出来高1.4倍で裏付けあり（ルール1: 急落は買い、打診買い）",
+      "trancheNumber": 1
     }
   ],
   "equityHistory": [
@@ -1488,6 +1528,10 @@
     {
       "date": "2026-12-11",
       "totalEquityJpy": 2971327.0867844024
+    },
+    {
+      "date": "2026-12-12",
+      "totalEquityJpy": 2972661.9770808774
     }
   ]
 }
