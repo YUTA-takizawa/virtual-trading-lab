@@ -1,7 +1,7 @@
 {
-  "cashUsd": 0.0004497150493989466,
-  "realizedPnlTotalUsd": -1744.3605360822999,
-  "feesPaidTotalUsd": 0.4885909338315432,
+  "cashUsd": 695.5690655333407,
+  "realizedPnlTotalUsd": -1792.6232902887277,
+  "feesPaidTotalUsd": 0.5129201484992221,
   "positions": {
     "CRWD": {
       "lots": [
@@ -57,15 +57,6 @@
         }
       ]
     },
-    "GILD": {
-      "lots": [
-        {
-          "quantity": 4.24634,
-          "entryPriceUsd": 175.1699981689453,
-          "entryDate": "2026-11-06"
-        }
-      ]
-    },
     "APP": {
       "lots": [
         {
@@ -95,10 +86,11 @@
     }
   },
   "pendingOrders": {
-    "GILD": {
-      "action": "sell",
-      "reason": "平均取得単価からATRの2倍下落、ボラティリティ・ストップで損切り",
-      "queuedDate": "2026-12-12"
+    "PEP": {
+      "action": "buy",
+      "budgetUsd": 1000,
+      "reason": "ATR基準（14日ATR×1.5）を超える上振れブレイクを検知、買い",
+      "queuedDate": "2026-12-15"
     }
   },
   "log": [
@@ -455,13 +447,19 @@
       "priceUsd": 59.209999084472656,
       "quantity": 13.16755,
       "reason": "ATR基準（14日ATR×1.5）を超える上振れブレイクを検知、買い"
+    },
+    {
+      "date": "2026-12-15",
+      "symbol": "GILD",
+      "action": "sell",
+      "priceUsd": 163.80999755859375,
+      "quantity": 4.24634,
+      "reason": "平均取得単価からATRの2倍下落、ボラティリティ・ストップで損切り",
+      "realizedPnlUsd": -48.262754206427985,
+      "feesUsd": 0.024329214667678956
     }
   ],
   "equityHistory": [
-    {
-      "date": "2026-09-15",
-      "totalEquityUsd": 9733.12791493384
-    },
     {
       "date": "2026-09-16",
       "totalEquityUsd": 9820.63149966159
@@ -713,6 +711,10 @@
     {
       "date": "2026-12-12",
       "totalEquityUsd": 8703.755362702492
+    },
+    {
+      "date": "2026-12-15",
+      "totalEquityUsd": 8542.572318465736
     }
   ]
 }
