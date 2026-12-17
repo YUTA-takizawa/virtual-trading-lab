@@ -1,8 +1,8 @@
 {
-  "cash": 1266797.5103665155,
+  "cash": 1001044.5103665155,
   "realizedPnlTotal": -85788.42315673828,
   "taxPaidTotal": 38119.06525604248,
-  "commissionPaidTotal": 13475,
+  "commissionPaidTotal": 13728,
   "positions": {
     "9508.T": {
       "tranches": [
@@ -79,19 +79,21 @@
           "entryDate": "2026-12-14"
         }
       ]
-    }
-  },
-  "pendingOrders": {
+    },
     "2175.T": {
-      "action": "buy",
-      "trancheNumber": 1,
-      "limitPrice": 2677,
-      "reason": "朝の急落（-9.8%）を確認、RSI 50・出来高2.4倍で裏付けあり（ルール1: 朝の急落は買い、打診買い）",
-      "queuedDate": "2026-12-17"
+      "tranches": [
+        {
+          "trancheNumber": 1,
+          "shares": 100,
+          "entryPrice": 2655,
+          "entryDate": "2026-12-17"
+        }
+      ]
     }
   },
+  "pendingOrders": {},
   "lastRunDate": "2026-12-17",
-  "lastRunSession": "morning",
+  "lastRunSession": "afternoon",
   "log": [
     {
       "date": "2026-09-21",
@@ -934,6 +936,15 @@
       "reason": "株価が75日移動平均を3%超下回りトレンドが崩れたため手仕舞い（トレンド割れ決済）",
       "realizedPnl": -8800,
       "tax": 0
+    },
+    {
+      "date": "2026-12-17",
+      "symbol": "2175.T",
+      "action": "buy",
+      "price": 2655,
+      "shares": 100,
+      "reason": "朝の急落（-9.8%）を確認、RSI 50・出来高2.4倍で裏付けあり（ルール1: 朝の急落は買い、打診買い）",
+      "trancheNumber": 1
     }
   ],
   "equityHistory": [
@@ -1551,8 +1562,13 @@
       "date": "2026-12-17",
       "session": "morning",
       "totalEquity": 2880867.517690734
+    },
+    {
+      "date": "2026-12-17",
+      "session": "afternoon",
+      "totalEquity": 2870504.5140286246
     }
   ],
   "lastMorningRunDate": "2026-12-17",
-  "lastAfternoonRunDate": "2026-12-16"
+  "lastAfternoonRunDate": "2026-12-17"
 }
