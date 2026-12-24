@@ -1,5 +1,5 @@
 {
-  "cash": 236415.41958038317,
+  "cash": 129115.41958038317,
   "realizedPnlTotal": -32098.41766357422,
   "taxPaidTotal": 23421.162756042482,
   "commissionPaidTotal": 7865,
@@ -33,19 +33,21 @@
           "entryDate": "2026-12-17"
         }
       ]
-    }
-  },
-  "pendingOrders": {
+    },
     "9552.T": {
-      "action": "buy",
-      "trancheNumber": 1,
-      "limitPrice": 1073,
-      "reason": "朝の急落（-6.9%）を確認、RSI 53・出来高1.3倍で裏付けあり（ルール1: 朝の急落は買い、打診買い）",
-      "queuedDate": "2026-12-23"
+      "tranches": [
+        {
+          "trancheNumber": 1,
+          "shares": 100,
+          "entryPrice": 1073,
+          "entryDate": "2026-12-24"
+        }
+      ]
     }
   },
-  "lastRunDate": "2026-12-23",
-  "lastRunSession": "afternoon",
+  "pendingOrders": {},
+  "lastRunDate": "2026-12-24",
+  "lastRunSession": "morning",
   "log": [
     {
       "date": "2026-09-30",
@@ -491,19 +493,18 @@
       "shares": 100,
       "reason": "朝の急落（-9.8%）を確認、RSI 50・出来高2.4倍で裏付けあり（ルール1: 朝の急落は買い、打診買い）",
       "trancheNumber": 1
+    },
+    {
+      "date": "2026-12-24",
+      "symbol": "9552.T",
+      "action": "buy",
+      "price": 1073,
+      "shares": 100,
+      "reason": "朝の急落（-6.9%）を確認、RSI 53・出来高1.3倍で裏付けあり（ルール1: 朝の急落は買い、打診買い）",
+      "trancheNumber": 1
     }
   ],
   "equityHistory": [
-    {
-      "date": "2026-09-25",
-      "session": "morning",
-      "totalEquity": 1015233.9509454346
-    },
-    {
-      "date": "2026-09-25",
-      "session": "afternoon",
-      "totalEquity": 1008083.9509454346
-    },
     {
       "date": "2026-09-28",
       "session": "morning",
@@ -1118,8 +1119,13 @@
       "date": "2026-12-23",
       "session": "afternoon",
       "totalEquity": 922265.4195803832
+    },
+    {
+      "date": "2026-12-24",
+      "session": "morning",
+      "totalEquity": 922515.4195803832
     }
   ],
-  "lastMorningRunDate": "2026-12-23",
+  "lastMorningRunDate": "2026-12-24",
   "lastAfternoonRunDate": "2026-12-23"
 }
