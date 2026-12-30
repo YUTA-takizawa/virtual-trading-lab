@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T12:05:54.084Z",
-  "lastPublishedAt": "2026-12-30T12:05:54.084Z",
+  "generatedAt": "2026-12-30T19:27:44.396Z",
+  "lastPublishedAt": "2026-12-30T19:27:44.396Z",
   "strategies": [
     {
       "id": "perfect-order",
@@ -22,11 +22,11 @@
       "description": "BTCとETHの75日トレンド比の相対パフォーマンスを比較し、出遅れている方（BTC想定）が5%以上劣後したら買い、差が縮まったら利確。空売り非対応のためロングオンリーの簡易ペアトレード",
       "initialCapitalYen": 1000000,
       "cashJpy": 905920.8755477326,
-      "totalEquityJpy": 1011269.9113366376,
-      "changePct": 1.1269911336637568,
+      "totalEquityJpy": 1010085.2259056426,
+      "changePct": 1.0085225905642612,
       "realizedPnlJpy": 5920.803067987799,
       "spreadCostTotalJpy": 1527.2888603073893,
-      "unrealizedPnlJpy": 5349.108268649807,
+      "unrealizedPnlJpy": 4164.422837654807,
       "tradeCount": 2,
       "openPositions": 1
     },
@@ -59,20 +59,6 @@
       "openPositions": 0
     },
     {
-      "id": "ichimoku",
-      "name": "一目均衡表（転換線/基準線クロス）",
-      "description": "転換線（9日）が基準線（26日）を上抜けたら買い、下抜けたら売り。雲（先行スパン）は意図的に省略した簡易版",
-      "initialCapitalYen": 1000000,
-      "cashJpy": 3.81915015168488e-8,
-      "totalEquityJpy": 934382.4299652551,
-      "changePct": -6.561757003474492,
-      "realizedPnlJpy": -51030.74498488399,
-      "spreadCostTotalJpy": 21485.73460541877,
-      "unrealizedPnlJpy": -14586.825049860945,
-      "tradeCount": 27,
-      "openPositions": 10
-    },
-    {
       "id": "keltner-breakout",
       "name": "ケルトナーチャネル・ブレイクアウト",
       "description": "25日移動平均±ATR14×2のチャネル上限を上抜けたら買い（順張り）、中心線を割ったら手仕舞い",
@@ -99,6 +85,20 @@
       "unrealizedPnlJpy": 0,
       "tradeCount": 7,
       "openPositions": 0
+    },
+    {
+      "id": "ichimoku",
+      "name": "一目均衡表（転換線/基準線クロス）",
+      "description": "転換線（9日）が基準線（26日）を上抜けたら買い、下抜けたら売り。雲（先行スパン）は意図的に省略した簡易版",
+      "initialCapitalYen": 1000000,
+      "cashJpy": 3.81915015168488e-8,
+      "totalEquityJpy": 913737.672602697,
+      "changePct": -8.626232739730295,
+      "realizedPnlJpy": -51030.74498488399,
+      "spreadCostTotalJpy": 21485.73460541877,
+      "unrealizedPnlJpy": -35231.58241241891,
+      "tradeCount": 27,
+      "openPositions": 10
     },
     {
       "id": "breakout",
@@ -148,13 +148,41 @@
       "description": "価格は10日前より下落しているのにRSIは上昇している強気ダイバージェンスで買い、逆（価格上昇・RSI下落）の弱気ダイバージェンスで手仕舞う",
       "initialCapitalYen": 1000000,
       "cashJpy": 8.299975888803601e-7,
-      "totalEquityJpy": 799093.0974803964,
-      "changePct": -20.09069025196036,
+      "totalEquityJpy": 779484.0606597883,
+      "changePct": -22.05159393402117,
       "realizedPnlJpy": 79315.55365993237,
       "spreadCostTotalJpy": 28796.73921515566,
-      "unrealizedPnlJpy": -280222.456179536,
+      "unrealizedPnlJpy": -299831.49300014426,
       "tradeCount": 45,
       "openPositions": 12
+    },
+    {
+      "id": "bollinger",
+      "name": "ボリンジャーバンド逆張り",
+      "description": "20日移動平均±2σの下限バンドを割ったら買い、中央線（20日SMA）まで戻ったら利確",
+      "initialCapitalYen": 1000000,
+      "cashJpy": 502247.05560678116,
+      "totalEquityJpy": 662668.5449735754,
+      "changePct": -33.73314550264246,
+      "realizedPnlJpy": -308359.2768399556,
+      "spreadCostTotalJpy": 24902.358659004214,
+      "unrealizedPnlJpy": -28972.17818646909,
+      "tradeCount": 42,
+      "openPositions": 2
+    },
+    {
+      "id": "buy-and-hold",
+      "name": "バイ・アンド・ホールド（BTC一点集中）",
+      "description": "ビットコイン(BTC-JPY)だけに元本を一点集中投下し、一度買ったら二度と売らない。他の戦略群が「何もしない」より本当に優れているかを測るベンチマーク",
+      "initialCapitalYen": 1000000,
+      "cashJpy": 50000.003018654184,
+      "totalEquityJpy": 662116.7535326942,
+      "changePct": -33.78832464673059,
+      "realizedPnlJpy": 0,
+      "spreadCostTotalJpy": 4726.368144185731,
+      "unrealizedPnlJpy": -337883.24646730575,
+      "tradeCount": 0,
+      "openPositions": 1
     },
     {
       "id": "parabolic-reversal",
@@ -162,11 +190,11 @@
       "description": "25日移動平均から15%以上下に乖離＋RSI20未満という極端なパニック売り（カピチュレーション）だけに反応して買い、+10%の反発かRSI70超で早めに利確",
       "initialCapitalYen": 1000000,
       "cashJpy": 231703.2056701408,
-      "totalEquityJpy": 673014.8639830351,
-      "changePct": -32.6985136016965,
+      "totalEquityJpy": 662047.0687486043,
+      "changePct": -33.79529312513957,
       "realizedPnlJpy": -68296.79433172192,
       "spreadCostTotalJpy": 6139.462091698464,
-      "unrealizedPnlJpy": -258688.34168524307,
+      "unrealizedPnlJpy": -269656.13691967377,
       "tradeCount": 13,
       "openPositions": 7
     },
@@ -176,27 +204,13 @@
       "description": "MACD線（EMA12-EMA26）がシグナル線を上抜けたら買い、下抜けたら売り",
       "initialCapitalYen": 1000000,
       "cashJpy": 7.275812095031142e-7,
-      "totalEquityJpy": 671049.8473657978,
-      "changePct": -32.89501526342021,
+      "totalEquityJpy": 655391.2172970672,
+      "changePct": -34.460878270293286,
       "realizedPnlJpy": -328689.6322551218,
       "spreadCostTotalJpy": 49075.667536175766,
-      "unrealizedPnlJpy": -260.5203790803944,
+      "unrealizedPnlJpy": -15919.15044781107,
       "tradeCount": 69,
       "openPositions": 7
-    },
-    {
-      "id": "buy-and-hold",
-      "name": "バイ・アンド・ホールド（BTC一点集中）",
-      "description": "ビットコイン(BTC-JPY)だけに元本を一点集中投下し、一度買ったら二度と売らない。他の戦略群が「何もしない」より本当に優れているかを測るベンチマーク",
-      "initialCapitalYen": 1000000,
-      "cashJpy": 50000.003018654184,
-      "totalEquityJpy": 669078.4999834743,
-      "changePct": -33.09215000165258,
-      "realizedPnlJpy": 0,
-      "spreadCostTotalJpy": 4726.368144185731,
-      "unrealizedPnlJpy": -330921.50001652574,
-      "tradeCount": 0,
-      "openPositions": 1
     },
     {
       "id": "stochastic",
@@ -204,27 +218,13 @@
       "description": "売られすぎ圏（20以下）で%Kが%Dを上抜けたら買い、買われすぎ圏（80以上）で%Kが%Dを下抜けたら売り",
       "initialCapitalYen": 1000000,
       "cashJpy": 201492.33541473455,
-      "totalEquityJpy": 664784.7409495686,
-      "changePct": -33.52152590504314,
+      "totalEquityJpy": 653045.9728348127,
+      "changePct": -34.69540271651873,
       "realizedPnlJpy": -74850.23449523155,
       "spreadCostTotalJpy": 20476.743305503027,
-      "unrealizedPnlJpy": -260365.0245551999,
+      "unrealizedPnlJpy": -272103.7926699559,
       "tradeCount": 20,
       "openPositions": 8
-    },
-    {
-      "id": "bollinger",
-      "name": "ボリンジャーバンド逆張り",
-      "description": "20日移動平均±2σの下限バンドを割ったら買い、中央線（20日SMA）まで戻ったら利確",
-      "initialCapitalYen": 1000000,
-      "cashJpy": 602247.0556066344,
-      "totalEquityJpy": 664199.1429743624,
-      "changePct": -33.580085702563764,
-      "realizedPnlJpy": -308359.2768399556,
-      "spreadCostTotalJpy": 24404.84622119402,
-      "unrealizedPnlJpy": -27441.580185682156,
-      "tradeCount": 41,
-      "openPositions": 1
     },
     {
       "id": "day-of-week",
@@ -232,11 +232,11 @@
       "description": "値動きを一切見ず、毎週月曜に買い、金曜に手仕舞う。週末を跨いで持ち越さないという仮説の検証",
       "initialCapitalYen": 1000000,
       "cashJpy": 8.444330887869e-7,
-      "totalEquityJpy": 663088.9198958694,
-      "changePct": -33.69110801041305,
+      "totalEquityJpy": 647491.0054115427,
+      "changePct": -35.25089945884573,
       "realizedPnlJpy": -310635.3660970472,
       "spreadCostTotalJpy": 138563.53911319288,
-      "unrealizedPnlJpy": -26275.714007083738,
+      "unrealizedPnlJpy": -41873.628491410294,
       "tradeCount": 226,
       "openPositions": 7
     },
@@ -246,11 +246,11 @@
       "description": "候補16銘柄の直近20日騰落率を比較し、上位3銘柄だけを均等配分で買う。ランキング外に落ちたら手仕舞い",
       "initialCapitalYen": 1000000,
       "cashJpy": 348256.4978675169,
-      "totalEquityJpy": 652881.1319903999,
-      "changePct": -34.71188680096001,
+      "totalEquityJpy": 646132.3860312151,
+      "changePct": -35.38676139687849,
       "realizedPnlJpy": -351743.50409726583,
       "spreadCostTotalJpy": 137728.42328556222,
-      "unrealizedPnlJpy": 4624.636087664659,
+      "unrealizedPnlJpy": -2124.109871520118,
       "tradeCount": 206,
       "openPositions": 3
     },
@@ -260,11 +260,11 @@
       "description": "20日出来高加重平均線（VWAP）から5%以上下に乖離したら買い、VWAPまで戻ったら利確",
       "initialCapitalYen": 1000000,
       "cashJpy": 291069.5234293003,
-      "totalEquityJpy": 647636.4171625709,
-      "changePct": -35.236358283742916,
+      "totalEquityJpy": 636261.0186451231,
+      "changePct": -36.373898135487686,
       "realizedPnlJpy": -314405.8163874288,
       "spreadCostTotalJpy": 40619.82659197382,
-      "unrealizedPnlJpy": -37957.76645000048,
+      "unrealizedPnlJpy": -49333.16496744812,
       "tradeCount": 60,
       "openPositions": 4
     },
@@ -274,11 +274,11 @@
       "description": "75日移動平均から3%刻みで下に引いた仮想グリッドラインに触れるたびに買い増し、平均取得単価+4.5%で利確",
       "initialCapitalYen": 1000000,
       "cashJpy": 0.0001612017158549861,
-      "totalEquityJpy": 642307.5604787173,
-      "changePct": -35.769243952128264,
+      "totalEquityJpy": 625540.7855367843,
+      "changePct": -37.44592144632157,
       "realizedPnlJpy": 34734.91388218994,
       "spreadCostTotalJpy": 11655.97342929005,
-      "unrealizedPnlJpy": -392427.3534034723,
+      "unrealizedPnlJpy": -409194.12834540533,
       "tradeCount": 86,
       "openPositions": 15
     },
@@ -288,11 +288,11 @@
       "description": "RSI14が30未満で買い、70超で売り。値動き%・出来高・トレンドは一切見ない素朴な比較用ベースライン",
       "initialCapitalYen": 1000000,
       "cashJpy": 85260.47767817217,
-      "totalEquityJpy": 627720.2592777245,
-      "changePct": -37.227974072227546,
+      "totalEquityJpy": 615074.233923458,
+      "changePct": -38.4925766076542,
       "realizedPnlJpy": -23141.690088147807,
       "spreadCostTotalJpy": 12319.719781041866,
-      "unrealizedPnlJpy": -349138.0506341277,
+      "unrealizedPnlJpy": -361784.0759883943,
       "tradeCount": 15,
       "openPositions": 9
     },
@@ -316,11 +316,11 @@
       "description": "値動きを見ず、7日ごとに定額（約8,333円）を機械的に買い増す。含み益+50%到達時のみ全部売って利確、それ以外は損切りしない",
       "initialCapitalYen": 1000000,
       "cashJpy": 0.10414223290081281,
-      "totalEquityJpy": 594370.1316156005,
-      "changePct": -40.56298683843995,
+      "totalEquityJpy": 579831.3956367825,
+      "changePct": -42.01686043632174,
       "realizedPnlJpy": 31293.024665762652,
       "spreadCostTotalJpy": 5871.409846893321,
-      "unrealizedPnlJpy": -436922.8930501614,
+      "unrealizedPnlJpy": -451461.62902897946,
       "tradeCount": 67,
       "openPositions": 16
     }
@@ -1770,6 +1770,10 @@
       {
         "date": "2026-12-30",
         "totalEquityJpy": 1002196.3491978247
+      },
+      {
+        "date": "2026-12-31",
+        "totalEquityJpy": 1002196.3491978247
       }
     ],
     "trend-follow": [
@@ -3215,6 +3219,10 @@
       },
       {
         "date": "2026-12-30",
+        "totalEquityJpy": 946396.8171444179
+      },
+      {
+        "date": "2026-12-31",
         "totalEquityJpy": 946396.8171444179
       }
     ],
@@ -4662,6 +4670,10 @@
       {
         "date": "2026-12-30",
         "totalEquityJpy": 924690.2177469023
+      },
+      {
+        "date": "2026-12-31",
+        "totalEquityJpy": 924690.2177469023
       }
     ],
     "breakout": [
@@ -6107,6 +6119,10 @@
       },
       {
         "date": "2026-12-30",
+        "totalEquityJpy": 895577.8692198595
+      },
+      {
+        "date": "2026-12-31",
         "totalEquityJpy": 895577.8692198595
       }
     ],
@@ -7554,6 +7570,10 @@
       {
         "date": "2026-12-30",
         "totalEquityJpy": 664199.1429743624
+      },
+      {
+        "date": "2026-12-31",
+        "totalEquityJpy": 662668.5449735754
       }
     ],
     "rsi-only": [
@@ -9000,6 +9020,10 @@
       {
         "date": "2026-12-30",
         "totalEquityJpy": 627720.2592777245
+      },
+      {
+        "date": "2026-12-31",
+        "totalEquityJpy": 615074.233923458
       }
     ],
     "dca": [
@@ -10446,6 +10470,10 @@
       {
         "date": "2026-12-30",
         "totalEquityJpy": 594370.1316156005
+      },
+      {
+        "date": "2026-12-31",
+        "totalEquityJpy": 579831.3956367825
       }
     ],
     "grid": [
@@ -11892,6 +11920,10 @@
       {
         "date": "2026-12-30",
         "totalEquityJpy": 642307.5604787173
+      },
+      {
+        "date": "2026-12-31",
+        "totalEquityJpy": 625540.7855367843
       }
     ],
     "momentum": [
@@ -13338,6 +13370,10 @@
       {
         "date": "2026-12-30",
         "totalEquityJpy": 652881.1319903999
+      },
+      {
+        "date": "2026-12-31",
+        "totalEquityJpy": 646132.3860312151
       }
     ],
     "volume-spike": [
@@ -14783,6 +14819,10 @@
       },
       {
         "date": "2026-12-30",
+        "totalEquityJpy": 835622.6481976329
+      },
+      {
+        "date": "2026-12-31",
         "totalEquityJpy": 835622.6481976329
       }
     ],
@@ -16230,6 +16270,10 @@
       {
         "date": "2026-12-30",
         "totalEquityJpy": 671049.8473657978
+      },
+      {
+        "date": "2026-12-31",
+        "totalEquityJpy": 655391.2172970672
       }
     ],
     "ichimoku": [
@@ -17676,6 +17720,10 @@
       {
         "date": "2026-12-30",
         "totalEquityJpy": 934382.4299652551
+      },
+      {
+        "date": "2026-12-31",
+        "totalEquityJpy": 913737.672602697
       }
     ],
     "stochastic": [
@@ -19122,6 +19170,10 @@
       {
         "date": "2026-12-30",
         "totalEquityJpy": 664784.7409495686
+      },
+      {
+        "date": "2026-12-31",
+        "totalEquityJpy": 653045.9728348127
       }
     ],
     "atr-breakout": [
@@ -20567,6 +20619,10 @@
       },
       {
         "date": "2026-12-30",
+        "totalEquityJpy": 835563.9202593286
+      },
+      {
+        "date": "2026-12-31",
         "totalEquityJpy": 835563.9202593286
       }
     ],
@@ -22014,6 +22070,10 @@
       {
         "date": "2026-12-30",
         "totalEquityJpy": 647636.4171625709
+      },
+      {
+        "date": "2026-12-31",
+        "totalEquityJpy": 636261.0186451231
       }
     ],
     "day-of-week": [
@@ -23460,6 +23520,10 @@
       {
         "date": "2026-12-30",
         "totalEquityJpy": 663088.9198958694
+      },
+      {
+        "date": "2026-12-31",
+        "totalEquityJpy": 647491.0054115427
       }
     ],
     "parabolic-reversal": [
@@ -24906,6 +24970,10 @@
       {
         "date": "2026-12-30",
         "totalEquityJpy": 673014.8639830351
+      },
+      {
+        "date": "2026-12-31",
+        "totalEquityJpy": 662047.0687486043
       }
     ],
     "rsi-divergence": [
@@ -26352,6 +26420,10 @@
       {
         "date": "2026-12-30",
         "totalEquityJpy": 799093.0974803964
+      },
+      {
+        "date": "2026-12-31",
+        "totalEquityJpy": 779484.0606597883
       }
     ],
     "relative-strength-pair": [
@@ -27798,6 +27870,10 @@
       {
         "date": "2026-12-30",
         "totalEquityJpy": 1011269.9113366376
+      },
+      {
+        "date": "2026-12-31",
+        "totalEquityJpy": 1010085.2259056426
       }
     ],
     "keltner-breakout": [
@@ -29243,6 +29319,10 @@
       },
       {
         "date": "2026-12-30",
+        "totalEquityJpy": 928025.9913002749
+      },
+      {
+        "date": "2026-12-31",
         "totalEquityJpy": 928025.9913002749
       }
     ],
@@ -30690,6 +30770,10 @@
       {
         "date": "2026-12-30",
         "totalEquityJpy": 1037521.9237502398
+      },
+      {
+        "date": "2026-12-31",
+        "totalEquityJpy": 1037521.9237502398
       }
     ],
     "round-number": [
@@ -32135,6 +32219,10 @@
       },
       {
         "date": "2026-12-30",
+        "totalEquityJpy": 608114.6321473863
+      },
+      {
+        "date": "2026-12-31",
         "totalEquityJpy": 608114.6321473863
       }
     ],
@@ -33582,6 +33670,10 @@
       {
         "date": "2026-12-30",
         "totalEquityJpy": 669078.4999834743
+      },
+      {
+        "date": "2026-12-31",
+        "totalEquityJpy": 662116.7535326942
       }
     ]
   },
@@ -33596,10 +33688,20 @@
         "name": "コスモス",
         "quantity": 417.28893703,
         "avgEntryPriceJpy": 214.22486824035641,
-        "currentPriceJpy": 148.46328735351562,
-        "marketValueJpy": 61952.087367727974,
-        "unrealizedPnlJpy": -27441.580185682156,
+        "currentPriceJpy": 145.98757934570312,
+        "marketValueJpy": 60919.00180475124,
+        "unrealizedPnlJpy": -28474.665748658896,
         "firstEntryDate": "2026-11-06"
+      },
+      {
+        "symbol": "XLM-JPY",
+        "name": "ステラルーメン",
+        "quantity": 5761.39728336,
+        "avgEntryPriceJpy": 17.356900606155392,
+        "currentPriceJpy": 17.27054786682129,
+        "marketValueJpy": 99502.48756204302,
+        "unrealizedPnlJpy": -497.5124378101954,
+        "firstEntryDate": "2026-12-31"
       }
     ],
     "rsi-only": [
@@ -33608,9 +33710,9 @@
         "name": "エックスアールピー",
         "quantity": 445.96221121,
         "avgEntryPriceJpy": 224.23424560546874,
-        "currentPriceJpy": 122.73917388916016,
-        "marketValueJpy": 54737.03338969856,
-        "unrealizedPnlJpy": -45262.96660952251,
+        "currentPriceJpy": 120.20149993896484,
+        "marketValueJpy": 53605.326703539446,
+        "unrealizedPnlJpy": -46394.67329568163,
         "firstEntryDate": "2026-10-08"
       },
       {
@@ -33618,9 +33720,9 @@
         "name": "ドージコイン",
         "quantity": 7565.84700829,
         "avgEntryPriceJpy": 13.217290792465208,
-        "currentPriceJpy": 7.601334571838379,
-        "marketValueJpy": 57510.534429354746,
-        "unrealizedPnlJpy": -42489.46557051712,
+        "currentPriceJpy": 7.403186321258545,
+        "marketValueJpy": 56011.375080507416,
+        "unrealizedPnlJpy": -43988.62491936445,
         "firstEntryDate": "2026-10-09"
       },
       {
@@ -33628,9 +33730,9 @@
         "name": "ソラナ",
         "quantity": 5.70052319,
         "avgEntryPriceJpy": 17542.249482421874,
-        "currentPriceJpy": 9794.9794921875,
-        "marketValueJpy": 55836.50774078927,
-        "unrealizedPnlJpy": -44163.49223852212,
+        "currentPriceJpy": 9502.806640625,
+        "marketValueJpy": 54170.96962496881,
+        "unrealizedPnlJpy": -45829.03035434258,
         "firstEntryDate": "2026-10-09"
       },
       {
@@ -33638,9 +33740,9 @@
         "name": "チェーンリンク",
         "quantity": 46.98925419,
         "avgEntryPriceJpy": 2128.1461413574216,
-        "currentPriceJpy": 1227.3048095703125,
-        "marketValueJpy": 57670.137665508955,
-        "unrealizedPnlJpy": -42329.86232420259,
+        "currentPriceJpy": 1191.5657958984375,
+        "marketValueJpy": 55990.788067581336,
+        "unrealizedPnlJpy": -44009.21192213021,
         "firstEntryDate": "2026-10-12"
       },
       {
@@ -33648,9 +33750,9 @@
         "name": "ステラルーメン",
         "quantity": 3201.35114936,
         "avgEntryPriceJpy": 31.2368107509613,
-        "currentPriceJpy": 17.79736328125,
-        "marketValueJpy": 56975.609396007145,
-        "unrealizedPnlJpy": -43024.39060392362,
+        "currentPriceJpy": 17.27054786682129,
+        "marketValueJpy": 55289.08826352523,
+        "unrealizedPnlJpy": -44710.911736405535,
         "firstEntryDate": "2026-10-13"
       },
       {
@@ -33658,9 +33760,9 @@
         "name": "チリーズ",
         "quantity": 44491.57324116,
         "avgEntryPriceJpy": 2.2476166319847106,
-        "currentPriceJpy": 1.0467489957809448,
-        "marketValueJpy": 46571.50961089858,
-        "unrealizedPnlJpy": -53428.49038909852,
+        "currentPriceJpy": 1.014249563217163,
+        "marketValueJpy": 45125.55872669095,
+        "unrealizedPnlJpy": -54874.44127330616,
         "firstEntryDate": "2026-10-16"
       },
       {
@@ -33668,9 +33770,9 @@
         "name": "ビットコイン",
         "quantity": 0.00777773,
         "avgEntryPriceJpy": 12857214.239999998,
-        "currentPriceJpy": 7910078.5,
-        "marketValueJpy": 61522.454851805,
-        "unrealizedPnlJpy": -38477.48605907019,
+        "currentPriceJpy": 7821127,
+        "marketValueJpy": 60830.61410171,
+        "unrealizedPnlJpy": -39169.326809165184,
         "firstEntryDate": "2026-10-19"
       },
       {
@@ -33678,9 +33780,9 @@
         "name": "カルダノ",
         "quantity": 2658.42637393,
         "avgEntryPriceJpy": 34.45568109512329,
-        "currentPriceJpy": 20.267112731933594,
-        "marketValueJpy": 53878.62700998476,
-        "unrealizedPnlJpy": -37719.2643450123,
+        "currentPriceJpy": 19.80977439880371,
+        "marketValueJpy": 52662.82672338309,
+        "unrealizedPnlJpy": -38935.06463161396,
         "firstEntryDate": "2026-10-19"
       },
       {
@@ -33688,9 +33790,9 @@
         "name": "コスモス",
         "quantity": 658.46155806,
         "avgEntryPriceJpy": 151.86915435791013,
-        "currentPriceJpy": 148.46328735351562,
-        "marketValueJpy": 97757.36750550539,
-        "unrealizedPnlJpy": -2242.632494258753,
+        "currentPriceJpy": 145.98757934570312,
+        "marketValueJpy": 96127.20895337955,
+        "unrealizedPnlJpy": -3872.7910463845906,
         "firstEntryDate": "2026-12-21"
       }
     ],
@@ -33700,9 +33802,9 @@
         "name": "ビットコイン",
         "quantity": 0.005710819999999999,
         "avgEntryPriceJpy": 12775679.80441826,
-        "currentPriceJpy": 7910078.5,
-        "marketValueJpy": 45173.03449936999,
-        "unrealizedPnlJpy": -27786.573241297887,
+        "currentPriceJpy": 7821127,
+        "marketValueJpy": 44665.04849413999,
+        "unrealizedPnlJpy": -28294.559246527886,
         "firstEntryDate": "2026-09-05"
       },
       {
@@ -33710,9 +33812,9 @@
         "name": "イーサリアム",
         "quantity": 0.16694322,
         "avgEntryPriceJpy": 399337.26453937264,
-        "currentPriceJpy": 256477.34375,
-        "marketValueJpy": 42817.153622671874,
-        "unrealizedPnlJpy": -23849.49518552281,
+        "currentPriceJpy": 252022.546875,
+        "marketValueJpy": 42073.45548791344,
+        "unrealizedPnlJpy": -24593.193320281247,
         "firstEntryDate": "2026-09-05"
       },
       {
@@ -33720,9 +33822,9 @@
         "name": "ビットコインキャッシュ",
         "quantity": 1.5508198800000002,
         "avgEntryPriceJpy": 42988.01297715902,
-        "currentPriceJpy": 29880.607421875,
-        "marketValueJpy": 46339.4400163193,
-        "unrealizedPnlJpy": -20327.225110356903,
+        "currentPriceJpy": 29168.3125,
+        "marketValueJpy": 45234.7988910525,
+        "unrealizedPnlJpy": -21431.8662356237,
         "firstEntryDate": "2026-09-05"
       },
       {
@@ -33730,9 +33832,9 @@
         "name": "ライトコイン",
         "quantity": 7.10868517,
         "avgEntryPriceJpy": 9378.199300967235,
-        "currentPriceJpy": 6486.73291015625,
-        "marketValueJpy": 46112.14204017868,
-        "unrealizedPnlJpy": -20554.524251911476,
+        "currentPriceJpy": 6349.23046875,
+        "marketValueJpy": 45134.680474115274,
+        "unrealizedPnlJpy": -21531.985817974877,
         "firstEntryDate": "2026-09-05"
       },
       {
@@ -33740,9 +33842,9 @@
         "name": "エックスアールピー",
         "quantity": 302.78342309,
         "avgEntryPriceJpy": 220.17938096070552,
-        "currentPriceJpy": 122.73917388916016,
-        "marketValueJpy": 37163.38721739866,
-        "unrealizedPnlJpy": -29503.279443720927,
+        "currentPriceJpy": 120.20149993896484,
+        "marketValueJpy": 36395.021612072196,
+        "unrealizedPnlJpy": -30271.645049047387,
         "firstEntryDate": "2026-09-05"
       },
       {
@@ -33750,9 +33852,9 @@
         "name": "ステラルーメン",
         "quantity": 2219.33166126,
         "avgEntryPriceJpy": 30.039073397279893,
-        "currentPriceJpy": 17.79736328125,
-        "marketValueJpy": 39498.25181702429,
-        "unrealizedPnlJpy": -27168.41484847197,
+        "currentPriceJpy": 17.27054786682129,
+        "marketValueJpy": 38329.073688142846,
+        "unrealizedPnlJpy": -28337.59297735342,
         "firstEntryDate": "2026-09-05"
       },
       {
@@ -33760,9 +33862,9 @@
         "name": "ポルカドット",
         "quantity": 383.77611855,
         "avgEntryPriceJpy": 173.71238968841217,
-        "currentPriceJpy": 87.72576141357422,
-        "marketValueJpy": 33667.052212144874,
-        "unrealizedPnlJpy": -32999.614446518994,
+        "currentPriceJpy": 84.01675415039062,
+        "marketValueJpy": 32243.623801006514,
+        "unrealizedPnlJpy": -34423.04285765735,
         "firstEntryDate": "2026-09-05"
       },
       {
@@ -33770,9 +33872,9 @@
         "name": "コスモス",
         "quantity": 246.22359064,
         "avgEntryPriceJpy": 270.7566179168615,
-        "currentPriceJpy": 148.46328735351562,
-        "marketValueJpy": 36555.16369040072,
-        "unrealizedPnlJpy": -30111.502962631475,
+        "currentPriceJpy": 145.98757934570312,
+        "marketValueJpy": 35945.585975340924,
+        "unrealizedPnlJpy": -30721.08067769127,
         "firstEntryDate": "2026-09-05"
       },
       {
@@ -33780,9 +33882,9 @@
         "name": "カルダノ",
         "quantity": 1876.58094307,
         "avgEntryPriceJpy": 35.525601446146496,
-        "currentPriceJpy": 20.267112731933594,
-        "marketValueJpy": 38032.87752379795,
-        "unrealizedPnlJpy": -28633.7891411406,
+        "currentPriceJpy": 19.80977439880371,
+        "marketValueJpy": 37174.64512331101,
+        "unrealizedPnlJpy": -29492.02154162754,
         "firstEntryDate": "2026-09-05"
       },
       {
@@ -33790,9 +33892,9 @@
         "name": "チェーンリンク",
         "quantity": 33.88106157,
         "avgEntryPriceJpy": 1967.6675841529632,
-        "currentPriceJpy": 1227.3048095703125,
-        "marketValueJpy": 41582.38981820888,
-        "unrealizedPnlJpy": -25084.27674977082,
+        "currentPriceJpy": 1191.5657958984375,
+        "marketValueJpy": 40371.51409554102,
+        "unrealizedPnlJpy": -26295.152472438687,
         "firstEntryDate": "2026-09-05"
       },
       {
@@ -33800,9 +33902,9 @@
         "name": "ドージコイン",
         "quantity": 4911.26142693,
         "avgEntryPriceJpy": 13.574245162472199,
-        "currentPriceJpy": 7.601334571838379,
-        "marketValueJpy": 37332.1412758593,
-        "unrealizedPnlJpy": -29334.525390281564,
+        "currentPriceJpy": 7.403186321258545,
+        "marketValueJpy": 36358.9834159729,
+        "unrealizedPnlJpy": -30307.683250167964,
         "firstEntryDate": "2026-09-05"
       },
       {
@@ -33810,9 +33912,9 @@
         "name": "ソラナ",
         "quantity": 3.89609521,
         "avgEntryPriceJpy": 17111.149105928267,
-        "currentPriceJpy": 9794.9794921875,
-        "marketValueJpy": 38162.17268155995,
-        "unrealizedPnlJpy": -28504.493387642953,
+        "currentPriceJpy": 9502.806640625,
+        "marketValueJpy": 37023.83943409525,
+        "unrealizedPnlJpy": -29642.82663510765,
         "firstEntryDate": "2026-09-05"
       },
       {
@@ -33820,9 +33922,9 @@
         "name": "ファイルコイン",
         "quantity": 449.95015052,
         "avgEntryPriceJpy": 148.16456130680544,
-        "currentPriceJpy": 72.60250091552734,
-        "marketValueJpy": 32667.506215069967,
-        "unrealizedPnlJpy": -33999.16044665691,
+        "currentPriceJpy": 70.57757568359375,
+        "marketValueJpy": 31756.390802169703,
+        "unrealizedPnlJpy": -34910.27585955718,
         "firstEntryDate": "2026-09-05"
       },
       {
@@ -33830,9 +33932,9 @@
         "name": "チリーズ",
         "quantity": 28982.74724517,
         "avgEntryPriceJpy": 2.3002190269479414,
-        "currentPriceJpy": 1.0467489957809448,
-        "marketValueJpy": 30337.661573854642,
-        "unrealizedPnlJpy": -36329.00509270843,
+        "currentPriceJpy": 1.014249563217163,
+        "marketValueJpy": 29395.738734247112,
+        "unrealizedPnlJpy": -37270.92793231596,
         "firstEntryDate": "2026-09-05"
       },
       {
@@ -33840,9 +33942,9 @@
         "name": "アバランチ",
         "quantity": 30.44566777,
         "avgEntryPriceJpy": 1642.269774880634,
-        "currentPriceJpy": 910.9259643554688,
-        "marketValueJpy": 27733.749273833462,
-        "unrealizedPnlJpy": -22266.250680895013,
+        "currentPriceJpy": 890.9949951171875,
+        "marketValueJpy": 27126.937606070664,
+        "unrealizedPnlJpy": -22873.06234865781,
         "firstEntryDate": "2026-09-21"
       },
       {
@@ -33850,9 +33952,9 @@
         "name": "ザ・サンドボックス",
         "quantity": 4600.05804076,
         "avgEntryPriceJpy": 9.057856726395498,
-        "currentPriceJpy": 4.6077470779418945,
-        "marketValueJpy": 21195.903995675006,
-        "unrealizedPnlJpy": -20470.762670632655,
+        "currentPriceJpy": 4.478629112243652,
+        "marketValueJpy": 20601.953859358233,
+        "unrealizedPnlJpy": -21064.71280694943,
         "firstEntryDate": "2026-10-02"
       }
     ],
@@ -33862,9 +33964,9 @@
         "name": "ステラルーメン",
         "quantity": 3659.55371246,
         "avgEntryPriceJpy": 27.325736375669837,
-        "currentPriceJpy": 17.79736328125,
-        "marketValueJpy": 65130.40686789773,
-        "unrealizedPnlJpy": -34869.593131388094,
+        "currentPriceJpy": 17.27054786682129,
+        "marketValueJpy": 63202.49756224398,
+        "unrealizedPnlJpy": -36797.50243704184,
         "firstEntryDate": "2026-10-15"
       },
       {
@@ -33872,9 +33974,9 @@
         "name": "ドージコイン",
         "quantity": 8117.5354853,
         "avgEntryPriceJpy": 12.319009899081465,
-        "currentPriceJpy": 7.601334571838379,
-        "marketValueJpy": 61704.10312253572,
-        "unrealizedPnlJpy": -38295.89687702004,
+        "currentPriceJpy": 7.403186321258545,
+        "marketValueJpy": 60095.62766710381,
+        "unrealizedPnlJpy": -39904.37233245196,
         "firstEntryDate": "2026-10-15"
       },
       {
@@ -33882,9 +33984,9 @@
         "name": "チリーズ",
         "quantity": 49315.28450391,
         "avgEntryPriceJpy": 2.0277688957065183,
-        "currentPriceJpy": 1.0467489957809448,
-        "marketValueJpy": 51620.724531119384,
-        "unrealizedPnlJpy": -48379.27546882697,
+        "currentPriceJpy": 1.014249563217163,
+        "marketValueJpy": 50018.00576802085,
+        "unrealizedPnlJpy": -49981.994231925506,
         "firstEntryDate": "2026-10-18"
       },
       {
@@ -33892,9 +33994,9 @@
         "name": "エックスアールピー",
         "quantity": 488.75671719,
         "avgEntryPriceJpy": 204.600768594587,
-        "currentPriceJpy": 122.73917388916016,
-        "marketValueJpy": 59989.59570067849,
-        "unrealizedPnlJpy": -40010.40429216272,
+        "currentPriceJpy": 120.20149993896484,
+        "marketValueJpy": 58749.290511482446,
+        "unrealizedPnlJpy": -41250.709481358754,
         "firstEntryDate": "2026-10-23"
       },
       {
@@ -33902,9 +34004,9 @@
         "name": "カルダノ",
         "quantity": 3191.30148197,
         "avgEntryPriceJpy": 31.335178002954933,
-        "currentPriceJpy": 20.267112731933594,
-        "marketValueJpy": 64678.46689667273,
-        "unrealizedPnlJpy": -35321.53310195109,
+        "currentPriceJpy": 19.80977439880371,
+        "marketValueJpy": 63218.962396393654,
+        "unrealizedPnlJpy": -36781.03760223018,
         "firstEntryDate": "2026-10-23"
       },
       {
@@ -33912,9 +34014,9 @@
         "name": "チェーンリンク",
         "quantity": 55.13647107,
         "avgEntryPriceJpy": 1813.6815431201217,
-        "currentPriceJpy": 1227.3048095703125,
-        "marketValueJpy": 67669.25612694539,
-        "unrealizedPnlJpy": -32330.74380549015,
+        "currentPriceJpy": 1191.5657958984375,
+        "marketValueJpy": 65698.73303355572,
+        "unrealizedPnlJpy": -34301.26689887982,
         "firstEntryDate": "2026-10-24"
       },
       {
@@ -33922,9 +34024,9 @@
         "name": "ソラナ",
         "quantity": 5.41711312,
         "avgEntryPriceJpy": 15383.347359179501,
-        "currentPriceJpy": 9794.9794921875,
-        "marketValueJpy": 53060.51191725984,
-        "unrealizedPnlJpy": -30272.820891668784,
+        "currentPriceJpy": 9502.806640625,
+        "marketValueJpy": 51477.77852975281,
+        "unrealizedPnlJpy": -31855.554279175813,
         "firstEntryDate": "2026-10-25"
       },
       {
@@ -33932,9 +34034,9 @@
         "name": "ポルカドット",
         "quantity": 466.19921561,
         "avgEntryPriceJpy": 152.44855333602754,
-        "currentPriceJpy": 87.72576141357422,
-        "marketValueJpy": 40897.6811597983,
-        "unrealizedPnlJpy": -30173.714826336985,
+        "currentPriceJpy": 84.01675415039062,
+        "marketValueJpy": 39168.54488301032,
+        "unrealizedPnlJpy": -31902.85110312497,
         "firstEntryDate": "2026-10-26"
       },
       {
@@ -33942,9 +34044,9 @@
         "name": "コスモス",
         "quantity": 414.74357599,
         "avgEntryPriceJpy": 241.11283642072715,
-        "currentPriceJpy": 148.46328735351562,
-        "marketValueJpy": 61574.194700228014,
-        "unrealizedPnlJpy": -38425.80529399628,
+        "currentPriceJpy": 145.98757934570312,
+        "marketValueJpy": 60547.41070796078,
+        "unrealizedPnlJpy": -39452.589286263516,
         "firstEntryDate": "2026-10-30"
       },
       {
@@ -33952,9 +34054,9 @@
         "name": "ライトコイン",
         "quantity": 7.61405603,
         "avgEntryPriceJpy": 8755.73626220431,
-        "currentPriceJpy": 6486.73291015625,
-        "marketValueJpy": 49390.347829574646,
-        "unrealizedPnlJpy": -17276.31865475174,
+        "currentPriceJpy": 6349.23046875,
+        "marketValueJpy": 48343.39653644567,
+        "unrealizedPnlJpy": -18323.26994788072,
         "firstEntryDate": "2026-10-30"
       },
       {
@@ -33962,9 +34064,9 @@
         "name": "ファイルコイン",
         "quantity": 420.63048284999996,
         "avgEntryPriceJpy": 139.41112980726763,
-        "currentPriceJpy": 72.60250091552734,
-        "marketValueJpy": 30538.825016215833,
-        "unrealizedPnlJpy": -28101.745829279174,
+        "currentPriceJpy": 70.57757568359375,
+        "marketValueJpy": 29687.079738172455,
+        "unrealizedPnlJpy": -28953.49110732255,
         "firstEntryDate": "2026-10-31"
       },
       {
@@ -33972,9 +34074,9 @@
         "name": "ザ・サンドボックス",
         "quantity": 2270.8320674,
         "avgEntryPriceJpy": 7.339453632831572,
-        "currentPriceJpy": 4.6077470779418945,
-        "marketValueJpy": 10463.419823059103,
-        "unrealizedPnlJpy": -6203.246843570258,
+        "currentPriceJpy": 4.478629112243652,
+        "marketValueJpy": 10170.21460607408,
+        "unrealizedPnlJpy": -6496.45206055528,
         "firstEntryDate": "2026-11-01"
       },
       {
@@ -33982,9 +34084,9 @@
         "name": "アバランチ",
         "quantity": 12.06451387,
         "avgEntryPriceJpy": 1381.4619342041017,
-        "currentPriceJpy": 910.9259643554688,
-        "marketValueJpy": 10989.878931509678,
-        "unrealizedPnlJpy": -5676.787734572734,
+        "currentPriceJpy": 890.9949951171875,
+        "marketValueJpy": 10749.421476691892,
+        "unrealizedPnlJpy": -5917.245189390522,
         "firstEntryDate": "2026-11-01"
       },
       {
@@ -33992,9 +34094,9 @@
         "name": "ビットコイン",
         "quantity": 0.00138866,
         "avgEntryPriceJpy": 12001968.284999998,
-        "currentPriceJpy": 7910078.5,
-        "marketValueJpy": 10984.40960981,
-        "unrealizedPnlJpy": -5682.243668838098,
+        "currentPriceJpy": 7821127,
+        "marketValueJpy": 10860.886219819999,
+        "unrealizedPnlJpy": -5805.767058828097,
         "firstEntryDate": "2026-11-06"
       },
       {
@@ -34002,9 +34104,9 @@
         "name": "イーサリアム",
         "quantity": 0.01409769,
         "avgEntryPriceJpy": 356296.745625,
-        "currentPriceJpy": 256477.34375,
-        "marketValueJpy": 3615.7380842109374,
-        "unrealizedPnlJpy": -1407.2229836191684,
+        "currentPriceJpy": 252022.546875,
+        "marketValueJpy": 3552.9357388542185,
+        "unrealizedPnlJpy": -1470.025328975887,
         "firstEntryDate": "2026-11-06"
       }
     ],
@@ -34014,9 +34116,9 @@
         "name": "ライトコイン",
         "quantity": 16.16575758,
         "avgEntryPriceJpy": 6185.91485595703,
-        "currentPriceJpy": 6486.73291015625,
-        "marketValueJpy": 104862.95171179387,
-        "unrealizedPnlJpy": 4862.951739871886,
+        "currentPriceJpy": 6349.23046875,
+        "marketValueJpy": 102640.12057736228,
+        "unrealizedPnlJpy": 2640.1206054402946,
         "firstEntryDate": "2026-12-12"
       },
       {
@@ -34024,9 +34126,9 @@
         "name": "イーサリアム",
         "quantity": 0.38745657,
         "avgEntryPriceJpy": 258093.437578125,
-        "currentPriceJpy": 256477.34375,
-        "marketValueJpy": 99373.83189208593,
-        "unrealizedPnlJpy": -626.166171443487,
+        "currentPriceJpy": 252022.546875,
+        "marketValueJpy": 97647.79157485171,
+        "unrealizedPnlJpy": -2352.2064886777057,
         "firstEntryDate": "2026-12-25"
       },
       {
@@ -34034,9 +34136,9 @@
         "name": "ファイルコイン",
         "quantity": 1382.70513072,
         "avgEntryPriceJpy": 72.32199966430663,
-        "currentPriceJpy": 72.60250091552734,
-        "marketValueJpy": 100387.85051900316,
-        "unrealizedPnlJpy": 387.85051923625923,
+        "currentPriceJpy": 70.57757568359375,
+        "marketValueJpy": 97587.97601148419,
+        "unrealizedPnlJpy": -2412.023988282707,
         "firstEntryDate": "2026-12-27"
       }
     ],
@@ -34047,9 +34149,9 @@
         "name": "カルダノ",
         "quantity": 4710.76685731,
         "avgEntryPriceJpy": 21.22796627998352,
-        "currentPriceJpy": 20.267112731933594,
-        "marketValueJpy": 95473.64295095831,
-        "unrealizedPnlJpy": -4526.357048882312,
+        "currentPriceJpy": 19.80977439880371,
+        "marketValueJpy": 93319.22868867265,
+        "unrealizedPnlJpy": -6680.771311167963,
         "firstEntryDate": "2026-12-07"
       },
       {
@@ -34057,9 +34159,9 @@
         "name": "ザ・サンドボックス",
         "quantity": 21264.28828401,
         "avgEntryPriceJpy": 4.702720291614532,
-        "currentPriceJpy": 4.6077470779418945,
-        "marketValueJpy": 97980.46220516114,
-        "unrealizedPnlJpy": -2019.5377947938402,
+        "currentPriceJpy": 4.478629112243652,
+        "marketValueJpy": 95234.8605599088,
+        "unrealizedPnlJpy": -4765.139440046177,
         "firstEntryDate": "2026-12-09"
       },
       {
@@ -34067,9 +34169,9 @@
         "name": "イーサリアム",
         "quantity": 0.40844828,
         "avgEntryPriceJpy": 244829.03929687498,
-        "currentPriceJpy": 256477.34375,
-        "marketValueJpy": 104757.72991365625,
-        "unrealizedPnlJpy": 4757.729918795255,
+        "currentPriceJpy": 252022.546875,
+        "marketValueJpy": 102938.17579231312,
+        "unrealizedPnlJpy": 2938.17579745213,
         "firstEntryDate": "2026-12-10"
       },
       {
@@ -34077,9 +34179,9 @@
         "name": "ビットコインキャッシュ",
         "quantity": 3.30404857,
         "avgEntryPriceJpy": 30265.89887695312,
-        "currentPriceJpy": 29880.607421875,
-        "marketValueJpy": 98726.97822297749,
-        "unrealizedPnlJpy": -1273.0216811840837,
+        "currentPriceJpy": 29168.3125,
+        "marketValueJpy": 96373.52120493812,
+        "unrealizedPnlJpy": -3626.478699223439,
         "firstEntryDate": "2026-12-10"
       },
       {
@@ -34087,9 +34189,9 @@
         "name": "ファイルコイン",
         "quantity": 1531.05334129,
         "avgEntryPriceJpy": 65.31451080322265,
-        "currentPriceJpy": 72.60250091552734,
-        "marketValueJpy": 111158.30161272842,
-        "unrealizedPnlJpy": 11158.30161273259,
+        "currentPriceJpy": 70.57757568359375,
+        "marketValueJpy": 108058.03307051407,
+        "unrealizedPnlJpy": 8058.033070518232,
         "firstEntryDate": "2026-12-10"
       },
       {
@@ -34097,9 +34199,9 @@
         "name": "アバランチ",
         "quantity": 105.92830243,
         "avgEntryPriceJpy": 944.034764099121,
-        "currentPriceJpy": 910.9259643554688,
-        "marketValueJpy": 96492.84104358549,
-        "unrealizedPnlJpy": -3507.158952339907,
+        "currentPriceJpy": 890.9949951171875,
+        "marketValueJpy": 94381.58730638982,
+        "unrealizedPnlJpy": -5618.41268953559,
         "firstEntryDate": "2026-12-10"
       },
       {
@@ -34107,9 +34209,9 @@
         "name": "エックスアールピー",
         "quantity": 541.47253326,
         "avgEntryPriceJpy": 131.69711013793943,
-        "currentPriceJpy": 122.73917388916016,
-        "marketValueJpy": 66459.8914160032,
-        "unrealizedPnlJpy": -4850.476433408096,
+        "currentPriceJpy": 120.20149993896484,
+        "marketValueJpy": 65085.810673603024,
+        "unrealizedPnlJpy": -6224.557175808263,
         "firstEntryDate": "2026-12-10"
       }
     ],
@@ -34119,9 +34221,9 @@
         "name": "ステラルーメン",
         "quantity": 5143.21969061,
         "avgEntryPriceJpy": 19.44307379722595,
-        "currentPriceJpy": 17.79736328125,
-        "marketValueJpy": 91535.7492690644,
-        "unrealizedPnlJpy": -8464.250730811445,
+        "currentPriceJpy": 17.27054786682129,
+        "marketValueJpy": 88826.22185625778,
+        "unrealizedPnlJpy": -11173.77814361806,
         "firstEntryDate": "2026-12-15"
       },
       {
@@ -34129,9 +34231,9 @@
         "name": "ライトコイン",
         "quantity": 14.67957906,
         "avgEntryPriceJpy": 6812.184433593749,
-        "currentPriceJpy": 6486.73291015625,
-        "marketValueJpy": 95222.50859574255,
-        "unrealizedPnlJpy": -4777.491368498216,
+        "currentPriceJpy": 6349.23046875,
+        "marketValueJpy": 93204.03063617648,
+        "unrealizedPnlJpy": -6795.9693280642805,
         "firstEntryDate": "2026-12-16"
       },
       {
@@ -34139,9 +34241,9 @@
         "name": "アバランチ",
         "quantity": 107.79295961,
         "avgEntryPriceJpy": 927.7043728637694,
-        "currentPriceJpy": 910.9259643554688,
-        "marketValueJpy": 98191.40568346933,
-        "unrealizedPnlJpy": -1808.5943106553361,
+        "currentPriceJpy": 890.9949951171875,
+        "marketValueJpy": 96042.98752137914,
+        "unrealizedPnlJpy": -3957.0124727455395,
         "firstEntryDate": "2026-12-23"
       },
       {
@@ -34149,9 +34251,9 @@
         "name": "イーサリアム",
         "quantity": 0.38745657,
         "avgEntryPriceJpy": 258093.437578125,
-        "currentPriceJpy": 256477.34375,
-        "marketValueJpy": 99373.83189208593,
-        "unrealizedPnlJpy": -626.166171443487,
+        "currentPriceJpy": 252022.546875,
+        "marketValueJpy": 97647.79157485171,
+        "unrealizedPnlJpy": -2352.2064886777057,
         "firstEntryDate": "2026-12-25"
       },
       {
@@ -34159,9 +34261,9 @@
         "name": "ビットコイン",
         "quantity": 0.01267508,
         "avgEntryPriceJpy": 7889492.204999998,
-        "currentPriceJpy": 7910078.5,
-        "marketValueJpy": 100260.87779378,
-        "unrealizedPnlJpy": 260.9329360286227,
+        "currentPriceJpy": 7821127,
+        "marketValueJpy": 99133.41041516,
+        "unrealizedPnlJpy": -866.5344425913773,
         "firstEntryDate": "2026-12-29"
       },
       {
@@ -34169,9 +34271,9 @@
         "name": "ビットコインキャッシュ",
         "quantity": 3.36982855,
         "avgEntryPriceJpy": 29675.100205078124,
-        "currentPriceJpy": 29880.607421875,
-        "marketValueJpy": 100692.52398157626,
-        "unrealizedPnlJpy": 692.5240863931508,
+        "currentPriceJpy": 29168.3125,
+        "marketValueJpy": 98292.21221782187,
+        "unrealizedPnlJpy": -1707.7876773612436,
         "firstEntryDate": "2026-12-29"
       },
       {
@@ -34179,9 +34281,9 @@
         "name": "エックスアールピー",
         "quantity": 810.07643741,
         "avgEntryPriceJpy": 123.44514095306396,
-        "currentPriceJpy": 122.73917388916016,
-        "marketValueJpy": 99428.11271477735,
-        "unrealizedPnlJpy": -571.8872840559873,
+        "currentPriceJpy": 120.20149993896484,
+        "marketValueJpy": 97372.40284189497,
+        "unrealizedPnlJpy": -2627.597156938368,
         "firstEntryDate": "2026-12-29"
       },
       {
@@ -34189,9 +34291,9 @@
         "name": "カルダノ",
         "quantity": 4982.24678786,
         "avgEntryPriceJpy": 20.07126588821411,
-        "currentPriceJpy": 20.267112731933594,
-        "marketValueJpy": 100975.75730787266,
-        "unrealizedPnlJpy": 975.7573080339142,
+        "currentPriceJpy": 19.80977439880371,
+        "marketValueJpy": 98697.18486667106,
+        "unrealizedPnlJpy": -1302.815133167691,
         "firstEntryDate": "2026-12-29"
       },
       {
@@ -34199,9 +34301,9 @@
         "name": "チェーンリンク",
         "quantity": 81.13415791,
         "avgEntryPriceJpy": 1232.52650390625,
-        "currentPriceJpy": 1227.3048095703125,
-        "marketValueJpy": 99576.34222338021,
-        "unrealizedPnlJpy": -423.6577728096976,
+        "currentPriceJpy": 1191.5657958984375,
+        "marketValueJpy": 96676.68744457865,
+        "unrealizedPnlJpy": -3323.3125516112527,
         "firstEntryDate": "2026-12-29"
       },
       {
@@ -34209,9 +34311,9 @@
         "name": "ドージコイン",
         "quantity": 6462.72309674,
         "avgEntryPriceJpy": 7.5771948623657215,
-        "currentPriceJpy": 7.601334571838379,
-        "marketValueJpy": 49125.32050346815,
-        "unrealizedPnlJpy": 156.0082579575365,
+        "currentPriceJpy": 7.403186321258545,
+        "marketValueJpy": 47844.743227867235,
+        "unrealizedPnlJpy": -1124.5690176433818,
         "firstEntryDate": "2026-12-29"
       }
     ],
@@ -34221,9 +34323,9 @@
         "name": "エックスアールピー",
         "quantity": 457.89349905,
         "avgEntryPriceJpy": 218.39139495849608,
-        "currentPriceJpy": 122.73917388916016,
-        "marketValueJpy": 56201.46980261394,
-        "unrealizedPnlJpy": -43798.530197342356,
+        "currentPriceJpy": 120.20149993896484,
+        "marketValueJpy": 55039.48539811098,
+        "unrealizedPnlJpy": -44960.51460184532,
         "firstEntryDate": "2026-10-09"
       },
       {
@@ -34231,9 +34333,9 @@
         "name": "ビットコインキャッシュ",
         "quantity": 2.244637,
         "avgEntryPriceJpy": 44550.633222656244,
-        "currentPriceJpy": 29880.607421875,
-        "marketValueJpy": 67071.11700161523,
-        "unrealizedPnlJpy": -32928.88270338821,
+        "currentPriceJpy": 29168.3125,
+        "marketValueJpy": 65472.2734650625,
+        "unrealizedPnlJpy": -34527.726239940945,
         "firstEntryDate": "2026-10-09"
       },
       {
@@ -34241,9 +34343,9 @@
         "name": "チリーズ",
         "quantity": 41627.72209796,
         "avgEntryPriceJpy": 2.402245305776596,
-        "currentPriceJpy": 1.0467489957809448,
-        "marketValueJpy": 43573.776302687875,
-        "unrealizedPnlJpy": -56426.2236973092,
+        "currentPriceJpy": 1.014249563217163,
+        "marketValueJpy": 42220.89895558138,
+        "unrealizedPnlJpy": -57779.1010444157,
         "firstEntryDate": "2026-10-09"
       },
       {
@@ -34251,9 +34353,9 @@
         "name": "ソラナ",
         "quantity": 5.8869231,
         "avgEntryPriceJpy": 16986.80247070312,
-        "currentPriceJpy": 9794.9794921875,
-        "marketValueJpy": 57662.29103658486,
-        "unrealizedPnlJpy": -42337.70882333442,
+        "currentPriceJpy": 9502.806640625,
+        "marketValueJpy": 55942.291927528706,
+        "unrealizedPnlJpy": -44057.70793239057,
         "firstEntryDate": "2026-10-14"
       },
       {
@@ -34261,9 +34363,9 @@
         "name": "ファイルコイン",
         "quantity": 607.88062457,
         "avgEntryPriceJpy": 164.50598350524902,
-        "currentPriceJpy": 72.60250091552734,
-        "marketValueJpy": 44133.65360187476,
-        "unrealizedPnlJpy": -55866.34639679814,
+        "currentPriceJpy": 70.57757568359375,
+        "marketValueJpy": 42902.74078717941,
+        "unrealizedPnlJpy": -57097.25921149348,
         "firstEntryDate": "2026-10-21"
       },
       {
@@ -34271,9 +34373,9 @@
         "name": "アバランチ",
         "quantity": 38.39579184,
         "avgEntryPriceJpy": 1543.7402362060545,
-        "currentPriceJpy": 910.9259643554688,
-        "marketValueJpy": 34975.723709043836,
-        "unrealizedPnlJpy": -24297.405055356263,
+        "currentPriceJpy": 890.9949951171875,
+        "marketValueJpy": 34210.45836300135,
+        "unrealizedPnlJpy": -25062.670401398755,
         "firstEntryDate": "2026-10-21"
       },
       {
@@ -34281,9 +34383,9 @@
         "name": "コスモス",
         "quantity": 426.07180852,
         "avgEntryPriceJpy": 151.11138656616208,
-        "currentPriceJpy": 148.46328735351562,
-        "marketValueJpy": 63256.02134153685,
-        "unrealizedPnlJpy": -1128.280420672664,
+        "currentPriceJpy": 145.98757934570312,
+        "marketValueJpy": 62201.19195328073,
+        "unrealizedPnlJpy": -2183.109808928782,
         "firstEntryDate": "2026-12-17"
       },
       {
@@ -34291,9 +34393,9 @@
         "name": "ステラルーメン",
         "quantity": 5417.56389501,
         "avgEntryPriceJpy": 18.458480958938598,
-        "currentPriceJpy": 17.79736328125,
-        "marketValueJpy": 96418.35273887671,
-        "unrealizedPnlJpy": -3581.647260998605,
+        "currentPriceJpy": 17.27054786682129,
+        "marketValueJpy": 93564.296570333,
+        "unrealizedPnlJpy": -6435.703429542319,
         "firstEntryDate": "2026-12-23"
       }
     ],
@@ -34304,9 +34406,9 @@
         "name": "コスモス",
         "quantity": 338.85230291,
         "avgEntryPriceJpy": 278.9553424072265,
-        "currentPriceJpy": 148.46328735351562,
-        "marketValueJpy": 50307.126817327844,
-        "unrealizedPnlJpy": -44217.53336640844,
+        "currentPriceJpy": 145.98757934570312,
+        "marketValueJpy": 49468.22745754785,
+        "unrealizedPnlJpy": -45056.43272618843,
         "firstEntryDate": "2026-10-21"
       },
       {
@@ -34314,9 +34416,9 @@
         "name": "ステラルーメン",
         "quantity": 5526.68674082,
         "avgEntryPriceJpy": 18.094023542404173,
-        "currentPriceJpy": 17.79736328125,
-        "marketValueJpy": 98360.4516680411,
-        "unrealizedPnlJpy": -1639.5483318489669,
+        "currentPriceJpy": 17.27054786682129,
+        "marketValueJpy": 95448.90790225835,
+        "unrealizedPnlJpy": -4551.092097631717,
         "firstEntryDate": "2026-12-28"
       },
       {
@@ -34324,9 +34426,9 @@
         "name": "ポルカドット",
         "quantity": 1187.56017022,
         "avgEntryPriceJpy": 84.2062596130371,
-        "currentPriceJpy": 87.72576141357422,
-        "marketValueJpy": 104179.6201569833,
-        "unrealizedPnlJpy": 4179.620157335451,
+        "currentPriceJpy": 84.01675415039062,
+        "marketValueJpy": 99774.95086016977,
+        "unrealizedPnlJpy": -225.0491394780734,
         "firstEntryDate": "2026-12-28"
       },
       {
@@ -34334,9 +34436,9 @@
         "name": "チリーズ",
         "quantity": 99087.45602716,
         "avgEntryPriceJpy": 1.0092094802856444,
-        "currentPriceJpy": 1.0467489957809448,
-        "marketValueJpy": 103719.69509091826,
-        "unrealizedPnlJpy": 3719.6950909214734,
+        "currentPriceJpy": 1.014249563217163,
+        "marketValueJpy": 100499.40899584688,
+        "unrealizedPnlJpy": 499.40899585009856,
         "firstEntryDate": "2026-12-30"
       }
     ],
@@ -34346,9 +34448,9 @@
         "name": "ビットコイン",
         "quantity": 0.01226089,
         "avgEntryPriceJpy": 8156009.662499999,
-        "currentPriceJpy": 7910078.5,
-        "marketValueJpy": 96984.602379865,
-        "unrealizedPnlJpy": -3015.334930984609,
+        "currentPriceJpy": 7821127,
+        "marketValueJpy": 95893.97782303,
+        "unrealizedPnlJpy": -4105.959487819609,
         "firstEntryDate": "2026-12-28"
       },
       {
@@ -34356,9 +34458,9 @@
         "name": "イーサリアム",
         "quantity": 0.38195795,
         "avgEntryPriceJpy": 261808.92257812497,
-        "currentPriceJpy": 256477.34375,
-        "marketValueJpy": 97963.56044019532,
-        "unrealizedPnlJpy": -2036.4389194540158,
+        "currentPriceJpy": 252022.546875,
+        "marketValueJpy": 96262.0153581539,
+        "unrealizedPnlJpy": -3737.984001495422,
         "firstEntryDate": "2026-12-28"
       },
       {
@@ -34366,9 +34468,9 @@
         "name": "ビットコインキャッシュ",
         "quantity": 3.25031243,
         "avgEntryPriceJpy": 30766.273066406247,
-        "currentPriceJpy": 29880.607421875,
-        "marketValueJpy": 97121.30971927058,
-        "unrealizedPnlJpy": -2878.690053243875,
+        "currentPriceJpy": 29168.3125,
+        "marketValueJpy": 94806.12868087438,
+        "unrealizedPnlJpy": -5193.871091640067,
         "firstEntryDate": "2026-12-28"
       },
       {
@@ -34376,9 +34478,9 @@
         "name": "ライトコイン",
         "quantity": 14.4117552,
         "avgEntryPriceJpy": 6938.780083007812,
-        "currentPriceJpy": 6486.73291015625,
-        "marketValueJpy": 93485.20674895548,
-        "unrealizedPnlJpy": -6514.7931939888,
+        "currentPriceJpy": 6349.23046875,
+        "marketValueJpy": 91503.55522400625,
+        "unrealizedPnlJpy": -8496.444718938019,
         "firstEntryDate": "2026-12-28"
       },
       {
@@ -34386,9 +34488,9 @@
         "name": "エックスアールピー",
         "quantity": 762.86221358,
         "avgEntryPriceJpy": 131.08527099609373,
-        "currentPriceJpy": 122.73917388916016,
-        "marketValueJpy": 93633.07788606525,
-        "unrealizedPnlJpy": -6366.922113748977,
+        "currentPriceJpy": 120.20149993896484,
+        "marketValueJpy": 91697.18231907496,
+        "unrealizedPnlJpy": -8302.817680739276,
         "firstEntryDate": "2026-12-28"
       },
       {
@@ -34396,9 +34498,9 @@
         "name": "ステラルーメン",
         "quantity": 5327.93297214,
         "avgEntryPriceJpy": 18.769004888534543,
-        "currentPriceJpy": 17.79736328125,
-        "marketValueJpy": 94823.15864332562,
-        "unrealizedPnlJpy": -5176.84135655442,
+        "currentPriceJpy": 17.27054786682129,
+        "marketValueJpy": 92016.32142655928,
+        "unrealizedPnlJpy": -7983.678573320747,
         "firstEntryDate": "2026-12-28"
       },
       {
@@ -34406,9 +34508,9 @@
         "name": "ポルカドット",
         "quantity": 1015.41443063,
         "avgEntryPriceJpy": 88.00810272216796,
-        "currentPriceJpy": 87.72576141357422,
-        "marketValueJpy": 89078.00407734768,
-        "unrealizedPnlJpy": -286.69343910904485,
+        "currentPriceJpy": 84.01675415039062,
+        "marketValueJpy": 85311.82457899959,
+        "unrealizedPnlJpy": -4052.872937457148,
         "firstEntryDate": "2026-12-28"
       }
     ],
@@ -34418,9 +34520,9 @@
         "name": "ステラルーメン",
         "quantity": 3639.34160006,
         "avgEntryPriceJpy": 27.477497577667233,
-        "currentPriceJpy": 17.79736328125,
-        "marketValueJpy": 64770.68456083347,
-        "unrealizedPnlJpy": -35229.31543911877,
+        "currentPriceJpy": 17.27054786682129,
+        "marketValueJpy": 62853.42330755021,
+        "unrealizedPnlJpy": -37146.57669240203,
         "firstEntryDate": "2026-10-19"
       },
       {
@@ -34428,9 +34530,9 @@
         "name": "チリーズ",
         "quantity": 49893.33550659,
         "avgEntryPriceJpy": 2.00427570104599,
-        "currentPriceJpy": 1.0467489957809448,
-        "marketValueJpy": 52225.798837684844,
-        "unrealizedPnlJpy": -47774.201162308615,
+        "currentPriceJpy": 1.014249563217163,
+        "marketValueJpy": 50604.29374500628,
+        "unrealizedPnlJpy": -49395.70625498718,
         "firstEntryDate": "2026-10-26"
       },
       {
@@ -34438,9 +34540,9 @@
         "name": "カルダノ",
         "quantity": 3293.27485962,
         "avgEntryPriceJpy": 30.364911603927606,
-        "currentPriceJpy": 20.267112731933594,
-        "marketValueJpy": 66745.17283716131,
-        "unrealizedPnlJpy": -33254.82716263708,
+        "currentPriceJpy": 19.80977439880371,
+        "marketValueJpy": 65239.03200232416,
+        "unrealizedPnlJpy": -34760.96799747423,
         "firstEntryDate": "2026-10-30"
       },
       {
@@ -34448,9 +34550,9 @@
         "name": "ファイルコイン",
         "quantity": 763.765269,
         "avgEntryPriceJpy": 130.93027931213376,
-        "currentPriceJpy": 72.60250091552734,
-        "marketValueJpy": 55451.26864182049,
-        "unrealizedPnlJpy": -44548.73135725649,
+        "currentPriceJpy": 70.57757568359375,
+        "marketValueJpy": 53904.70107734784,
+        "unrealizedPnlJpy": -46095.29892172914,
         "firstEntryDate": "2026-10-30"
       },
       {
@@ -34458,9 +34560,9 @@
         "name": "ザ・サンドボックス",
         "quantity": 13655.72886023,
         "avgEntryPriceJpy": 7.322933914661407,
-        "currentPriceJpy": 4.6077470779418945,
-        "marketValueJpy": 62922.14475289158,
-        "unrealizedPnlJpy": -37077.85524710725,
+        "currentPriceJpy": 4.478629112243652,
+        "marketValueJpy": 61158.944822331905,
+        "unrealizedPnlJpy": -38841.055177666916,
         "firstEntryDate": "2026-10-31"
       },
       {
@@ -34468,9 +34570,9 @@
         "name": "コスモス",
         "quantity": 445.95281779,
         "avgEntryPriceJpy": 224.23896881103514,
-        "currentPriceJpy": 148.46328735351562,
-        "marketValueJpy": 66207.62133366676,
-        "unrealizedPnlJpy": -33792.37866593828,
+        "currentPriceJpy": 145.98757934570312,
+        "marketValueJpy": 65103.57237155751,
+        "unrealizedPnlJpy": -34896.42762804753,
         "firstEntryDate": "2026-11-03"
       },
       {
@@ -34478,9 +34580,9 @@
         "name": "エックスアールピー",
         "quantity": 594.66725281,
         "avgEntryPriceJpy": 168.1612692260742,
-        "currentPriceJpy": 122.73917388916016,
-        "marketValueJpy": 72988.96734883575,
-        "unrealizedPnlJpy": -27011.032650876594,
+        "currentPriceJpy": 120.20149993896484,
+        "marketValueJpy": 71479.8957523456,
+        "unrealizedPnlJpy": -28520.10424736674,
         "firstEntryDate": "2026-11-11"
       }
     ],
@@ -34490,9 +34592,9 @@
         "name": "イーサリアム",
         "quantity": 0.26053558,
         "avgEntryPriceJpy": 383824.73203124997,
-        "currentPriceJpy": 256477.34375,
-        "marketValueJpy": 66821.47351076562,
-        "unrealizedPnlJpy": -33178.52566734066,
+        "currentPriceJpy": 252022.546875,
+        "marketValueJpy": 65660.84042315531,
+        "unrealizedPnlJpy": -34339.15875495097,
         "firstEntryDate": "2026-10-18"
       },
       {
@@ -34500,9 +34602,9 @@
         "name": "ソラナ",
         "quantity": 5.97919746,
         "avgEntryPriceJpy": 16724.6525390625,
-        "currentPriceJpy": 9794.9794921875,
-        "marketValueJpy": 58566.11650043959,
-        "unrealizedPnlJpy": -41433.88348050546,
+        "currentPriceJpy": 9502.806640625,
+        "marketValueJpy": 56819.157328496134,
+        "unrealizedPnlJpy": -43180.84265244891,
         "firstEntryDate": "2026-10-20"
       },
       {
@@ -34510,9 +34612,9 @@
         "name": "ビットコイン",
         "quantity": 0.00758067,
         "avgEntryPriceJpy": 13191440.054999996,
-        "currentPriceJpy": 7910078.5,
-        "marketValueJpy": 59963.694782595005,
-        "unrealizedPnlJpy": -40036.25909914182,
+        "currentPriceJpy": 7821127,
+        "marketValueJpy": 59289.38281509,
+        "unrealizedPnlJpy": -40710.57106664682,
         "firstEntryDate": "2026-10-21"
       },
       {
@@ -34520,9 +34622,9 @@
         "name": "チェーンリンク",
         "quantity": 52.89876553,
         "avgEntryPriceJpy": 1890.403282470703,
-        "currentPriceJpy": 1227.3048095703125,
-        "marketValueJpy": 64922.90935530126,
-        "unrealizedPnlJpy": -35077.090641258816,
+        "currentPriceJpy": 1191.5657958984375,
+        "marketValueJpy": 63032.35965079928,
+        "unrealizedPnlJpy": -36967.640345760796,
         "firstEntryDate": "2026-10-22"
       },
       {
@@ -34530,9 +34632,9 @@
         "name": "チリーズ",
         "quantity": 49024.3244199,
         "avgEntryPriceJpy": 2.0398037338256834,
-        "currentPriceJpy": 1.0467489957809448,
-        "marketValueJpy": 51316.16235536957,
-        "unrealizedPnlJpy": -48683.83764462407,
+        "currentPriceJpy": 1.014249563217163,
+        "marketValueJpy": 49722.89962990007,
+        "unrealizedPnlJpy": -50277.10037009357,
         "firstEntryDate": "2026-10-27"
       },
       {
@@ -34540,9 +34642,9 @@
         "name": "アバランチ",
         "quantity": 70.52524622,
         "avgEntryPriceJpy": 1417.931951293945,
-        "currentPriceJpy": 910.9259643554688,
-        "marketValueJpy": 64243.27792436038,
-        "unrealizedPnlJpy": -35756.722063850146,
+        "currentPriceJpy": 890.9949951171875,
+        "marketValueJpy": 62837.64141142734,
+        "unrealizedPnlJpy": -37162.358576783176,
         "firstEntryDate": "2026-11-01"
       },
       {
@@ -34550,9 +34652,9 @@
         "name": "カルダノ",
         "quantity": 3219.32527363,
         "avgEntryPriceJpy": 30.20297312736511,
-        "currentPriceJpy": 20.267112731933594,
-        "marketValueJpy": 65246.428241422174,
-        "unrealizedPnlJpy": -31986.76648627204,
+        "currentPriceJpy": 19.80977439880371,
+        "marketValueJpy": 63774.107386977324,
+        "unrealizedPnlJpy": -33459.08734071689,
         "firstEntryDate": "2026-11-04"
       },
       {
@@ -34560,9 +34662,9 @@
         "name": "ファイルコイン",
         "quantity": 835.16360369,
         "avgEntryPriceJpy": 84.25463413238525,
-        "currentPriceJpy": 72.60250091552734,
-        "marketValueJpy": 60634.96630151834,
-        "unrealizedPnlJpy": -9731.437568067,
+        "currentPriceJpy": 70.57757568359375,
+        "marketValueJpy": 58943.82244761387,
+        "unrealizedPnlJpy": -11422.581421971468,
         "firstEntryDate": "2026-12-02"
       },
       {
@@ -34570,9 +34672,9 @@
         "name": "コスモス",
         "quantity": 655.50313697,
         "avgEntryPriceJpy": 152.55457122802733,
-        "currentPriceJpy": 148.46328735351562,
-        "marketValueJpy": 97318.15058510803,
-        "unrealizedPnlJpy": -2681.849413977197,
+        "currentPriceJpy": 145.98757934570312,
+        "marketValueJpy": 95695.31621976518,
+        "unrealizedPnlJpy": -4304.68377932004,
         "firstEntryDate": "2026-12-17"
       },
       {
@@ -34580,9 +34682,9 @@
         "name": "ポルカドット",
         "quantity": 778.59612432,
         "avgEntryPriceJpy": 88.02150558471679,
-        "currentPriceJpy": 87.72576141357422,
-        "marketValueJpy": 68302.93783962989,
-        "unrealizedPnlJpy": -230.26526544183812,
+        "currentPriceJpy": 84.01675415039062,
+        "marketValueJpy": 65415.11915944041,
+        "unrealizedPnlJpy": -3118.0839456313142,
         "firstEntryDate": "2026-12-27"
       },
       {
@@ -34590,9 +34692,9 @@
         "name": "ドージコイン",
         "quantity": 12996.27322189,
         "avgEntryPriceJpy": 7.694513518810272,
-        "currentPriceJpy": 7.601334571838379,
-        "marketValueJpy": 98789.02094660982,
-        "unrealizedPnlJpy": -1210.9790533747198,
+        "currentPriceJpy": 7.403186321258545,
+        "marketValueJpy": 96213.83214363476,
+        "unrealizedPnlJpy": -3786.1678563497658,
         "firstEntryDate": "2026-12-28"
       },
       {
@@ -34600,9 +34702,9 @@
         "name": "エックスアールピー",
         "quantity": 350.07534901,
         "avgEntryPriceJpy": 123.35286975860593,
-        "currentPriceJpy": 122.73917388916016,
-        "marketValueJpy": 42967.95913644682,
-        "unrealizedPnlJpy": -214.83979568222597,
+        "currentPriceJpy": 120.20149993896484,
+        "marketValueJpy": 42079.582042658614,
+        "unrealizedPnlJpy": -1103.2168894704355,
         "firstEntryDate": "2026-12-30"
       }
     ],
@@ -34612,9 +34714,9 @@
         "name": "ビットコイン",
         "quantity": 0.01331833,
         "avgEntryPriceJpy": 7508443.4399999995,
-        "currentPriceJpy": 7910078.5,
-        "marketValueJpy": 105349.03578890499,
-        "unrealizedPnlJpy": 5349.108268649807,
+        "currentPriceJpy": 7821127,
+        "marketValueJpy": 104164.35035790999,
+        "unrealizedPnlJpy": 4164.422837654807,
         "firstEntryDate": "2026-12-18"
       }
     ],
@@ -34627,9 +34729,9 @@
         "name": "ビットコイン",
         "quantity": 0.07826452,
         "avgEntryPriceJpy": 12138322.665,
-        "currentPriceJpy": 7910078.5,
-        "marketValueJpy": 619078.4969648201,
-        "unrealizedPnlJpy": -330921.50001652574,
+        "currentPriceJpy": 7821127,
+        "marketValueJpy": 612116.75051404,
+        "unrealizedPnlJpy": -337883.24646730575,
         "firstEntryDate": "2026-09-08"
       }
     ]
@@ -35835,6 +35937,15 @@
         "quantity": 42335.54131295,
         "reason": "中央線（20日移動平均）まで回帰、利益確定",
         "realizedPnlJpy": -53810.5793218111
+      },
+      {
+        "date": "2026-12-31",
+        "symbol": "XLM-JPY",
+        "name": "ステラルーメン",
+        "action": "buy",
+        "priceJpy": 17.356900606155392,
+        "quantity": 5761.39728336,
+        "reason": "ボリンジャーバンド下限（17円）を割り込み、統計的な売られすぎと判断し買い"
       }
     ],
     "rsi-only": [
